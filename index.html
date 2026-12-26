@@ -1,14 +1,15 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><title>Pantalla del barco</title>
-<meta name="claude:search" content="Pantalla de instrumentos de un velero para el móvil: viento, VMG, velocidad, rumbo, fondo con aviso, escora, rosa de los vientos y mapa con la línea del recorrido. Funciona con datos inventados o por Bluetooth. Cifras grandes en negro sobre blanco, con modo noche.">
+<meta name="claude:search" content="Pantalla de instrumentos de un velero para el móvil: viento, VMG, velocidad, rumbo, fondo con aviso, escora, rosa de los vientos y mapa con la línea del recorrido. Funciona con datos inventados o por Bluetooth. Cifras grandes en negro sobre blanco, de día, y en rojo sobre negro de noche.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#e9e9e9">
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icono-192.png"><style>@font-face{font-family:Cifra;font-weight:700;src:url(data:font/woff2;base64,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) format("woff2")}
-:root{--fondo:#fff;--tinta:#000;--suave:#555;--raya:#000;--azul:#0039d1;--naranja:#e04f00;--rojo:#c80000;--verde:#007d00;--violeta:#6b2a94;
---mar:#cfe6f2;--tierra:#efe6c8;--costa:#4b4229;--barra:#e9e9e9;--t1:#e39a00;--t2:#d9480f;--t3:#a8005c;--t4:#3d0a70;
---a1:#bdd5ff;--a2:#7aa8f7;--a3:#2a60dd;--a4:#001f78;--r1:#ffb3b8;--r2:#f58070;--r3:#dd1a1a;--r4:#6b0000}
-:root[data-modo=noche]{--fondo:#000;--tinta:#fff;--suave:#aaa;--raya:#666;--azul:#5b93ff;--naranja:#ff8a1f;--rojo:#ff4a3d;--verde:#35d957;--violeta:#bb6bff;
---mar:#06141d;--tierra:#2b2a20;--costa:#8f8767;--barra:#1c1c1c;--t1:#7a5cff;--t2:#ff5c8a;--t3:#ffa04a;--t4:#fff27a;
---a1:#23365e;--a2:#3a5ea8;--a3:#5b93ff;--a4:#c4d8ff;--r1:#5c2523;--r2:#a83a33;--r3:#ff4a3d;--r4:#ffc2bb}
+:root{--fondo:#fff;--tinta:#000;--suave:#555;--raya:#000;--linea:#9c999c;--azul:#003ccd;--naranja:#e65900;--vmg:#e65900;--hueco:#eeeaee;--tenue:#b9bec9;--rojo:#cd0000;--verde:#008000;--violeta:#6b2a94;
+--mar:#d5eaf6;--tierra:#eee6c5;--costa:#000;--barra:#efefef;--g1:#aafa50;--g2:#5adc5a;--g3:#00b978;--g4:#00a0be;--g5:#0073d7;--g6:#0041b4;--g7:#000f5f;
+--a1:#bdd6ff;--a2:#7baaf6;--a3:#2961de;--a4:#00207b;--r1:#ffb6bd;--r2:#f68173;--r3:#de1c18;--r4:#6a0000}
+/* Noche: fondo negro; lo negro pasa a rojo, lo rojo y lo naranja a ámbar, lo violeta a azul; verde y azul siguen */
+:root[data-modo=noche]{--fondo:#000;--tinta:#ff2818;--suave:#ff2818;--raya:#a8200f;--linea:#7b1808;--azul:#4a8df6;--naranja:#fa0;--vmg:#fa0;--hueco:#310c08;--tenue:#5c2a20;--rojo:#fa0;--verde:#00d641;--violeta:#4a8df6;
+--mar:#000;--tierra:#311808;--costa:#ff2818;--barra:#1c0704;--g1:#b4ff5a;--g2:#5ae65a;--g3:#00ca7b;--g4:#00b6cd;--g5:#108df6;--g6:#315dff;--g7:#7a66ff;
+--a1:#102452;--a2:#2048a4;--a3:#4185f6;--a4:#a4d2ff;--r1:#523000;--r2:#945d00;--r3:#d59100;--r4:#ffde83;color-scheme:dark}
 *{box-sizing:border-box;min-width:0;min-height:0;margin:0}
 html,body{height:100%;overflow:hidden;overscroll-behavior:none}
 body{background:var(--fondo);color:var(--tinta);font:600 16px/1.35 system-ui,Roboto,sans-serif;display:flex;flex-direction:column;height:100dvh;
@@ -28,33 +29,33 @@ button:focus-visible{outline:3px solid var(--azul);outline-offset:-3px}
 #nombre small{display:block;font-size:13px;font-weight:500;color:var(--suave)}
 /* hojas: rejilla que llena la pantalla */
 .h{height:100%;display:grid}
-.h>*,.par>*{border-bottom:2px solid var(--raya)}.h>:last-child{border-bottom:0}
-.par{display:grid;grid-template-columns:1fr 1fr}.par>*{border-bottom:0}.par>*+*{border-left:2px solid var(--raya)}
+.h>*,.par>*{border-bottom:1.5px solid var(--linea)}.h>:last-child{border-bottom:0}
+.par{display:grid;grid-template-columns:1fr 1fr}.par>*{border-bottom:0}.par>*+*{border-left:1.5px solid var(--linea)}
 .c{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:4px 6px;overflow:hidden;text-align:center}
 .n{font-family:Cifra,"Roboto Condensed",sans-serif-condensed,sans-serif;font-weight:700;line-height:1.12;font-size:calc(var(--s)*var(--e,1));white-space:nowrap;font-variant-numeric:tabular-nums}
 .t{font-size:max(14px,min(4.6cqw,2.7cqh));line-height:1.2;white-space:nowrap}.f{font-weight:500}
 .linea{display:flex;align-items:baseline;justify-content:center;gap:.35em;white-space:nowrap}
-.az{color:var(--azul)}.na{color:var(--naranja)}.ro{color:var(--rojo)}.ve{color:var(--verde)}.vi{color:var(--violeta)}.su{color:var(--suave)}
+.az{color:var(--azul)}.na{color:var(--naranja)}.ro{color:var(--rojo)}.ve{color:var(--verde)}.vm{color:var(--vmg)}.su{color:var(--suave)}
 svg.d{width:100%;height:100%;display:block}svg text{font-family:Cifra,"Roboto Condensed",sans-serif;font-weight:700;fill:currentColor}
 .todo{grid-template-rows:23fr 33fr 21fr 13fr 10fr}
-.circ{display:grid;grid-template-columns:13cqw 1fr;padding:0}.circ>.v{position:relative;border-right:2px solid var(--raya)}
+.circ{display:grid;grid-template-columns:13cqw 1fr;padding:0}.circ>.v{padding:8px 0 8px 8px}
 .esq{position:absolute;left:8px;text-align:left}
-.vie{grid-template-rows:58fr 42fr}.dos{grid-template-rows:1fr 1fr}.vmg{grid-template-rows:62fr 38fr}.fon{grid-template-rows:1fr 1fr}
-.ros{grid-template-rows:62fr 38fr}.ros .mitad{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr}
-.ros .mitad>*:nth-child(even){border-left:2px solid var(--raya)}.ros .mitad>*:nth-child(-n+2){border-bottom:2px solid var(--raya)}
+.vie{grid-template-rows:58fr 42fr}.dos{grid-template-rows:1fr 1fr}.vmg{grid-template-columns:24cqw 1fr}.vmg>.v{padding:20px 0 20px 16px;border:0}.fon{grid-template-rows:1fr 1fr}
+.ros{grid-template-rows:62fr 38fr}.ros .mitad{display:grid;grid-template-columns:1fr 1.08fr 1.08fr;grid-template-rows:1fr 1fr}
+.ros .mitad>*{border-left:1.5px solid var(--linea);border-bottom:1.5px solid var(--linea)}.ros .mitad>:nth-child(1),.ros .mitad>:nth-child(4){border-left:0}.ros .mitad>:nth-child(n+4){border-bottom:0}.ros .fz{grid-column:2/4;gap:5px}
 .tonos{display:grid;grid-template-columns:repeat(4,1fr);gap:3px;width:100%;font-size:13px;font-weight:500;line-height:1.2}.tonos i{height:14px}
 .dat{grid-template-rows:25fr 25fr 17fr 17fr 16fr}
 @container (min-aspect-ratio:1/1){
  #mapa .zo{flex-direction:row}
  .todo{grid-template-columns:1fr 1fr;grid-template-rows:36fr 36fr 28fr}
- .todo .circ{grid-column:2;grid-row:1/3}.todo>:nth-child(1){grid-row:1}.todo>:nth-child(3){grid-row:2}.todo>:nth-child(4){grid-row:3}.todo>:nth-child(5){grid-column:2;grid-row:3;border-left:2px solid var(--raya)}.todo .circ{border-left:2px solid var(--raya)}
- .circ{grid-template-columns:7cqw 1fr}.h{--e:1.45}.fon,.rumb,.vmg,.vie{--e:1.6}.dat{--e:1.25;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr 24fr}.dat{grid-template-rows:38fr 38fr 24fr}
- .dat>:last-child{grid-column:1/3}.dat>:nth-child(even){border-left:2px solid var(--raya)}
- .vie,.dos,.vmg,.fon,.ros{grid-template-rows:1fr;grid-template-columns:1fr 1fr}
- .vie>*,.dos>*,.vmg>*,.fon>*,.ros>*{border-bottom:0}.vie>*+*,.dos>*+*,.vmg>*+*,.fon>*+*,.ros>*+*{border-left:2px solid var(--raya)}
+ .todo .circ{grid-column:2;grid-row:1/3}.todo>:nth-child(1){grid-row:1}.todo>:nth-child(3){grid-row:2}.todo>:nth-child(4){grid-row:3}.todo>:nth-child(5){grid-column:2;grid-row:3;border-left:1.5px solid var(--linea)}.todo .circ{border-left:1.5px solid var(--linea)}
+ .circ{grid-template-columns:7cqw 1fr}.vmg{grid-template-columns:16cqw 1fr}.vmg .n{line-height:1}.vmg>.c{gap:1cqh!important;--e:1.05}.bola{width:max(22px,10cqh)}.h{--e:1.45}.fon,.rumb,.vmg,.vie{--e:1.6}.dat{--e:1.25;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr 24fr}.dat{grid-template-rows:38fr 38fr 24fr}
+ .dat>:last-child{grid-column:1/3}.dat>:nth-child(even){border-left:1.5px solid var(--linea)}
+ .vie,.dos,.fon,.ros{grid-template-rows:1fr;grid-template-columns:1fr 1fr}
+ .vie>*,.dos>*,.fon>*,.ros>*{border-bottom:0}.vie>*+*,.dos>*+*,.fon>*+*,.ros>*+*{border-left:1.5px solid var(--linea)}
 }
 #mapa{position:absolute;inset:0;background:var(--mar)}#mapa canvas{width:100%;height:100%;display:block;touch-action:none}
-.bot{position:absolute;display:flex;gap:6px}.bot button{background:var(--fondo);border:2px solid var(--raya);border-radius:8px;padding:0 9px;font-size:14px;min-height:46px}
+.bot{position:absolute;display:flex;gap:5px}.bot button{background:var(--fondo);border:2px solid var(--raya);border-radius:8px;padding:0 8px;font-size:min(14px,3.4cqw);min-height:46px}
 .bot button[aria-pressed=true]{background:var(--tinta);color:var(--fondo)}
 .zo{right:8px;top:8px;flex-direction:column}.zo button{width:52px;height:52px;font-size:28px;line-height:1;padding:0}
 .ab{left:8px;right:8px;bottom:8px;flex-wrap:wrap}
@@ -77,8 +78,40 @@ svg.d{width:100%;height:100%;display:block}svg text{font-family:Cifra,"Roboto Co
 #aviso{position:fixed;inset:0;z-index:9;background:var(--fondo);color:var(--rojo);border:16px solid var(--rojo);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2vh;text-align:center;padding:10px}
 #aviso .tit{font-size:34px;line-height:1.1}#aviso .n{--s:min(46vw,34vh)}#aviso p{font-size:22px;color:var(--tinta)}
 #aviso button{background:var(--rojo);color:var(--fondo);font-size:22px;border-radius:12px;min-height:72px;padding:0 34px}
+#mapa.carta{bottom:174px}#demoras{position:absolute;left:0;right:0;bottom:0;height:174px;border-top:2px solid var(--raya);background:var(--fondo);display:grid;grid-auto-rows:1fr}
+#demoras>div{display:grid;grid-template-columns:30px 1fr auto 74px;gap:8px;align-items:center;padding:0 10px;border-bottom:1px solid var(--raya)}
+#demoras>div:last-child{border:0}#demoras svg{width:30px;height:30px}#demoras small{display:block;font-size:13px;font-weight:500;color:var(--suave)}#demoras small.ro{color:var(--rojo)}#demoras .n small{display:inline;font-size:14px}
+#demoras>div>:last-child{text-align:right}
+@container (min-aspect-ratio:1/1){#mapa.carta{bottom:0;right:46%}#demoras{left:54%;top:0;bottom:0;height:auto;border-top:0;border-left:2px solid var(--raya)}}
+button.ley{font:inherit;font-size:14px;font-weight:600;color:var(--tinta);min-height:44px;text-align:left}
+#ficha{position:absolute;left:0;right:0;bottom:0;min-height:174px;max-height:85%;overflow:auto;border-top:3px solid var(--tinta);background:var(--fondo);padding:12px 64px 12px 14px;font-size:16px;line-height:1.35}
+#ficha[hidden]{display:none}#ficha h3{margin:0 0 4px;font-size:20px}#ficha p{margin:0 0 5px}#ficha ul{margin:0;padding-left:20px}#ficha li{margin:0 0 5px}#ficha .ro{color:var(--rojo)}#ficha small{font-size:13px;color:var(--suave)}
+#cierra{position:absolute;right:4px;top:4px;width:52px;height:52px;font-size:34px;line-height:1}
+@container (min-aspect-ratio:1/1){#ficha{left:54%;top:0;max-height:none;border-top:0;border-left:3px solid var(--tinta)}}
+#marcas label{display:block;font-weight:600;margin-block:10px}#marcas input,#marcas select,#marcas textarea{font:inherit;font-size:18px;color:var(--tinta);background:var(--fondo);border:2px solid var(--raya);border-radius:8px;padding:8px;min-height:50px;width:100%;min-width:0;box-sizing:border-box}
+#marcas .pos{display:grid;grid-template-columns:78px 58px 12px 1fr 10px 86px;gap:6px;align-items:center;margin-block:10px;font-weight:600}#marcas .pos i{font-style:normal;font-size:20px}
+#mAviso{color:var(--rojo);min-height:1.4em}#mLista{list-style:none;padding:0}#mLista li{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;border-bottom:1px solid var(--raya);padding-block:8px;font-weight:600;overflow-wrap:anywhere}
+#mLista small{display:block;font-size:14px;font-weight:500;color:var(--suave)}#mLista button{min-height:48px;padding:0 12px;border:2px solid var(--raya);border-radius:8px}
+#oficial{top:58px}#ficha .dos{display:grid;align-items:start;grid-template-rows:auto;grid-template-columns:1fr 1fr;gap:8px;margin-right:-50px}#ficha .dos button{min-height:52px;border:2px solid var(--raya);border-radius:8px;padding:4px 8px;font-size:15px}#ficha button:disabled{opacity:.5}
+.t b{font-weight:700}.tv{font-weight:700;letter-spacing:-.01em}.nu{font-size:.8em;font-weight:500;color:var(--tinta)}.coord{font-size:max(16px,min(5cqw,3cqh))}
+.ic{width:max(18px,min(5.4cqw,3.4cqh));height:max(18px,min(5.4cqw,3.4cqh));flex:none;align-self:flex-end;margin-bottom:.45em}.ic.az{color:var(--azul)}
+.rumb .ic{width:min(9cqw,9cqh);height:min(9cqw,9cqh)}
+.tri{display:none;align-self:center}.tri svg{width:max(9px,2.6cqw);height:max(14px,4.2cqw);max-height:4cqh;display:block}:root[data-modo=noche] .tri{display:block}
+.barra{height:100%;display:grid;grid-template-rows:auto minmax(0,1fr) auto;justify-items:center;gap:8px}.tubo{width:100%;height:100%;display:block}.bola{width:min(100%,6.5cqh);aspect-ratio:1;display:block}
+.graf{display:block}.graf text{fill:var(--tinta);font-size:13px}.graf .vg{fill:var(--vmg)}
+#tira{position:absolute;left:0;right:0;bottom:0;height:66px;display:grid;grid-template-columns:repeat(4,1fr);border-top:1.5px solid var(--linea);background:var(--fondo)}#tira>*+*{border-left:1.5px solid var(--linea)}#tira .t{font-size:13px}#tira .n{--s:31px}
+#mapa:not(.carta){bottom:66px}.esc{display:flex;margin-top:3px}.esc i,.esc i:first-of-type{margin:0;width:22px;height:9px}.esq2{display:flex;font-size:12px}.esq2 span{width:22px}
+@container (min-aspect-ratio:1/1){#mapa:not(.carta){bottom:0;right:120px}#tira{left:auto;width:120px;top:0;height:auto;grid-template-columns:none;grid-template-rows:repeat(4,1fr);border-top:0;border-left:1.5px solid var(--linea)}#tira>*+*{border-left:0;border-top:1.5px solid var(--linea)}#tira .n{--s:24px}}
+#estado #luz{border-right:1.5px solid var(--linea);text-decoration:none;margin-left:auto}#estado.mal{color:var(--fondo)}
+:root[data-modo=noche] #demo{background:#2a1700;color:#fa0}:root[data-modo=noche] #demo button{border-color:#7b4a00}
+#mapa:not(.carta) .ab button{padding:0 7px}#estado button{padding:0 min(14px,2.6vw);font-size:min(16px,3.8vw)}
+#mapa .bot button{font-size:max(12px,min(14px,3.4vw))}#mapa .zo button{font-size:28px}
+.pol{grid-template-rows:17fr 50px minmax(0,66fr) 10fr}.pol .vas{gap:0}.pol .vas .linea{width:100%}.nohay{white-space:normal;padding:0 6px;color:var(--rojo)}.pol .av{color:var(--suave)}
+.vela{display:grid;grid-template-columns:1fr 1fr}.vela button{border-right:1.5px solid var(--linea);font-size:17px}.vela button[aria-pressed=true]{background:var(--tinta);color:var(--fondo)}
+.graf .ej{fill:var(--suave);font-weight:500;font-size:12px;paint-order:stroke;stroke:var(--fondo);stroke-width:4px}.graf .cv{fill:var(--suave);font-size:13px;paint-order:stroke;stroke:var(--fondo);stroke-width:3px}.graf .cv.si{fill:var(--azul);font-size:19px}
+@container (min-aspect-ratio:1/1){.pol{grid-template-columns:42cqw 1fr;grid-template-rows:1fr 46px auto}.pol #polD{grid-column:2;grid-row:1/4;border-left:1.5px solid var(--linea);border-bottom:0}.pol #polP{grid-column:1;grid-row:3;padding:6px}.pol{--e:1.4}.pol .n{line-height:1}.pol #polN>:first-child .n{--e:2}}
 </style></head><body>
-<div id="estado"><span id="txt"></span><button id="ajustes">Conexión y ajustes</button></div>
+<div id="estado"><span id="txt"></span><button id="luz" aria-label="Cambiar entre día y noche"></button><button id="ajustes">Conexión y ajustes</button></div>
 <div id="demo"><b id="queEs">DATOS INVENTADOS</b><button id="avanzar">+10 min</button><button id="probar">Probar poco fondo</button></div>
 <main id="hoja"></main>
 <nav id="pie"><button id="ant" aria-label="Hoja anterior"><svg viewBox="0 0 24 24"><path d="M16 3L7 12L16 21"/></svg></button><button id="nombre"></button><button id="sig" aria-label="Hoja siguiente"><svg viewBox="0 0 24 24"><path d="M8 3L17 12L8 21"/></svg></button></nav>
@@ -92,6 +125,20 @@ svg.d{width:100%;height:100%;display:block}svg text{font-family:Cifra,"Roboto Co
 <p>Lo último recibido:</p><div id="crudo"></div>
 <button class="g s" id="copiar">Copiar para enseñárselo a Claude</button>
 <button class="g" id="cerrar">Ir a las hojas</button></section>
+<section class="pan" id="marcas" hidden><h1>Mis marcas</h1>
+<p>Se guardan solo en este móvil. No se suben a internet.</p>
+<label>Tipo<select id="mTipo"></select></label>
+<label>Nombre (opcional)<input id="mNombre" maxlength="30" autocomplete="off"></label>
+<div class="pos"><span>Latitud</span><input id="mLaG" inputmode="numeric" value="38" aria-label="Grados de latitud"><i>º</i><input id="mLaM" inputmode="decimal" placeholder="00,000" aria-label="Minutos de latitud"><i>'</i><b>N</b></div>
+<div class="pos"><span>Longitud</span><input id="mLoG" inputmode="numeric" value="0" aria-label="Grados de longitud"><i>º</i><input id="mLoM" inputmode="decimal" placeholder="00,000" aria-label="Minutos de longitud"><i>'</i><select id="mLoH" aria-label="Este u oeste"><option value="">?</option><option>E</option><option value="O">O / W</option></select></div>
+<p id="mAviso" role="status"></p>
+<button class="g" id="mAnadir">Guardar la marca</button><button class="g s" id="mBarco">Usar la posición del barco</button>
+<p id="mCuantas"></p><ul id="mLista"></ul>
+<button class="g s" id="mCopiar">Copiar todas para otro móvil</button>
+<p>Si tres o más balizas amarillas se llaman igual y acaban en número (Granja 1, Granja 2, Granja 3), el mapa las une y marca la zona.</p>
+<label>Pegar marcas, una en cada línea<textarea id="mTexto" rows="4" placeholder="Nombre; Baliza amarilla; 38º 00,000' N 0º 00,000' E"></textarea></label>
+<button class="g s" id="mPegar">Añadir las pegadas</button>
+<button class="g" id="mCerrar">Volver al mapa</button></section>
 <section id="aviso" role="alert" hidden><div class="tit">POCO FONDO</div><div class="n" id="avF"></div><p id="avQ"></p><button id="enterado">Enterado</button></section>
 <script>"use strict";
 const SALIDA = null;
@@ -116,9 +163,10 @@ function nuevoBarco() {
   return {
     v: {}, utc: null, tUtc: 0,
     minutos: [],                // uno por minuto: viento y VMG, últimos 10
+    horas: [],                  // uno por minuto de la última hora: sumas y veces, para los gráficos
     ultVMG: [], tendencia: 0, nombre: 0,
     rosa: nuevaRosa(), acum: {s: 0, c: 0, v: 0, n: 0, seg: 0},
-    ruta: [],                   // [lat, lon, hora, velocidad, VMG, real: de dónde y nudos, aparente: de dónde y nudos]
+    ruta: [],                   // [lat, lon, hora, velocidad, VMG, real: de dónde y nudos, aparente: de dónde y nudos, hora del GPS]
     bien: 0, mal: 0, tFrase: 0, avisado: false
   };
 }
@@ -236,9 +284,20 @@ function cadaSegundo(b, t) {
       b.tendencia = c > VMG_MARGEN ? 1 : c < -VMG_MARGEN ? -1 : 0;
     }
   }
+  apuntarHora(b, twa, tws, t);
+  apuntarPolar(b, t);
   apuntarRosa(b, tws, t);
   apuntarRuta(b, t);
 }
+// Gráficos: medias de un minuto de velocidad, VMG y viento real; se guarda la última hora.
+function apuntarHora(b, twa, tws, t) {
+  const m = Math.floor(t / 60000), h = b.horas; let u = h[h.length - 1];
+  if (u && u.m > m) { b.horas = []; return; }                    // el reloj ha ido hacia atrás
+  if (!u || u.m !== m) { u = {m, sog: [0, 0], vmg: [0, 0], tws: [0, 0], s: 0, c: 0}; h.push(u); while (h[0].m <= m - 60) h.shift(); }
+  for (const [k, v] of [["sog", dato(b, "sog", t)], ["vmg", dato(b, "vmg", t)], ["tws", tws]]) if (v !== null) { u[k][0] += v; u[k][1]++; }
+  if (twa !== null) { u.s += Math.sin(twa * RAD); u.c += Math.cos(twa * RAD); }
+}
+const mediaHora = (u, k) => u && u[k][1] ? u[k][0] / u[k][1] : null;
 function mejorVMG(b, signo, t) {
   const m = Math.floor(t / 60000);
   return Math.max(0, ...b.minutos.filter(x => x.m > m - 10).map(x => x.vmg[signo]));
@@ -278,13 +337,19 @@ function resumenRosa(b, t) {
 
 // Recorrido: un punto cada 3 segundos como mucho, y solo si se ha movido.
 const metros = (a, b) => Math.hypot((a[0] - b[0]) * 111320, (a[1] - b[1]) * 111320 * Math.cos(a[0] * RAD));
+// ¿Hay que cortar la línea entre dos puntos? Sí, si la hora del GPS va hacia atrás, si el
+// salto es imposible para el barco (más de unos 15 nudos) o si faltaron datos un rato.
+function corte(p, q) {
+  const reloj = (q[2] - p[2]) / 1000, gps = p[9] && q[9] ? (q[9] - p[9]) / 1000 : reloj, d = metros(p, q);
+  return reloj < 0 || gps < 0 || d > 20 + 8 * gps || (reloj > 15 && d > 30);
+}
 function apuntarRuta(b, t) {
   const la = b.v.lat, lo = b.v.lon;
   if (!la || !lo || t - la.t > 3000) return;
   const u = b.ruta[b.ruta.length - 1], proa = dato(b, "brujula", t);
   // Vientos respecto al norte: solo con la brújula. Van con el punto para las flechas del mapa.
   const viento = (a, v) => { a = dato(b, a, t); v = dato(b, v, t); return proa === null || a === null || v === null ? [null, null] : [a360(proa + a), v]; };
-  const p = [la.v, lo.v, t, dato(b, "sog", t), dato(b, "vmg", t), ...viento("twa", "tws"), ...viento("awa", "aws")];
+  const p = [la.v, lo.v, t, dato(b, "sog", t), dato(b, "vmg", t), ...viento("twa", "tws"), ...viento("awa", "aws"), b.utc];
   if (u && (t - u[2] < 3000 || metros(u, p) < 5)) return;
   b.ruta.push(p);
   if (b.ruta.length > 30000) b.ruta = b.ruta.filter((x, i) => i % 2 || i > 15000);  // aligera lo más antiguo
@@ -356,11 +421,19 @@ const $ = id => document.getElementById(id);
 const nf = (v, d) => v === null ? "--" : v.toFixed(d).replace(".", ",").replace(/^-(0(,0)?)$/, "$1");
 const gr = v => v === null ? "--" : a360(Math.round(v)) + "°";
 const HOJAS = [["todo", "Todo"], ["viento", "Viento"], ["vmg", "VMG"], ["rumbo", "Velocidad y rumbo"],
-  ["fondo", "Fondo y escora"], ["rosa", "Rosa de los vientos"], ["mapa", "Mapa"], ["datos", "Hora y posición"]];
+  ["fondo", "Fondo y escora"], ["rosa", "Rosa de los vientos"], ["mapa", "Mapa"], ["senales", "Señales y faros"], ["graficos", "Gráficos de la última hora"], ["polar", "Polares"], ["datos", "Hora y posición"]];
 // Tamaño de una cifra: % del ancho de su casilla y % del alto de la hoja.
 const cifra = (t, w, h, clase = "") => `<div class="n ${clase}" style="--s:min(${w}cqw,${h}cqh)">${t}</div>`;
 const lado = v => v === null ? "" : v < 0 ? "ro" : "ve";
 const punto = (a, r) => (r * Math.sin(a * RAD)).toFixed(1) + "," + (-r * Math.cos(a * RAD)).toFixed(1);
+
+// Símbolos: satélite (dato del GPS), ola (dato del agua) y aguja (dato de la brújula)
+const SAT = `<svg class="ic" viewBox="0 0 24 24" aria-label="GPS"><g transform="rotate(42 12 11)" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="0" y="8" width="8" height="6"/><rect x="16" y="8" width="8" height="6"/><rect x="9.5" y="6.5" width="5" height="9" fill="currentColor"/></g><path d="M2 14a8 8 0 0 0 8 8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>`;
+const OLA = `<svg class="ic az" viewBox="0 0 24 24" aria-label="agua"><path d="M2 15C5 8 9 9 12 13S19 18 22 11" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/></svg>`;
+const AGUJA = `<svg class="ic" viewBox="0 0 24 24" aria-label="brújula"><path d="M12 1L17 12H7Z" fill="var(--rojo)"/><path d="M7.8 12.8H16.2L12 22Z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>`;
+const nudos = `<span class="nu">nudos</span>`;
+// De noche el rojo es el color normal, y un triángulo dice por qué lado entra el viento.
+const triangulo = (a, k) => `<i class="tri ${lado(a)}" style="visibility:${a !== null && (a < 0 ? -1 : 1) === k ? "visible" : "hidden"}"><svg viewBox="0 0 10 16"><path d="${k < 0 ? "M10 0V16L0 8Z" : "M0 0V16L10 8Z"}" fill="currentColor"/></svg></i>`;
 
 function circulo(b, t, centro) {
   const marcas = Array.from({length: 12}, (_, i) => `<path d="M${punto(i * 30, 100)}L${punto(i * 30, i % 3 ? 108 : 112)}"/>`).join("");
@@ -378,24 +451,23 @@ function circulo(b, t, centro) {
 }
 function bloqueViento(b, t, i, w, h) {
   const v = dato(b, i ? "tws" : "aws", t), a = dato(b, i ? "twa" : "awa", t), e = extremos(b, i, t);
-  return `<div class="c"><div class="t linea ${i ? "na" : "az"}"><svg width=".9em" height=".8em" viewBox="0 0 20 18"><path d="M2 2H18L10 16Z" ${i ? 'fill="none"' : 'fill="currentColor"'} stroke="currentColor" stroke-width="2.5"/></svg>${i ? "REAL" : "APARENTE"}</div>
-  <div class="linea">${cifra(nf(v, 1), w, h)}${cifra(a === null ? "--" : Math.abs(Math.round(a)) + "°", w * .64, h * .68, lado(a))}</div>
-  <div class="t f">${e ? `<b>${nf(e[0], 1)}</b> / ${nf(e[1], 1)}` : "&nbsp;"}</div></div>`;
+  return `<div class="c"><div class="t tv ${i ? "na" : "az"}"><svg width=".9em" height=".8em" viewBox="0 0 20 18"><path d="M2 2H18L10 16Z" ${i ? 'fill="none"' : 'fill="currentColor"'} stroke="currentColor" stroke-width="2.5"/></svg> VIENTO ${i ? "REAL" : "APARENTE"}</div>
+  <div class="linea">${cifra(nf(v, 1), w, h)}<div class="linea" style="gap:.1em">${triangulo(a, -1)}${cifra(a === null ? "--" : Math.abs(Math.round(a)) + "°", w * .64, h * .68, lado(a))}${triangulo(a, 1)}</div></div>
+  <div class="t f">${nudos} &nbsp; ${e ? `<b>${nf(e[0], 1)}</b> / ${nf(e[1], 1)}` : ""}</div></div>`;
 }
-// Barra del VMG, de abajo arriba, con la raya de la mejor de los últimos 10 minutos.
+// Barra del VMG, sin recuadro. Raya: el mejor de los últimos 10 minutos. La bolita sale
+// arriba con + si el VMG mejora, y abajo con - si empeora.
 function barraVMG(b, t) {
   const v = dato(b, "vmg", t), y = x => 100 - 100 * Math.min(1, x / VMG_TOPE);
-  const mejor = v === null ? 0 : mejorVMG(b, v < 0 ? 1 : 0, t), s = b.tendencia;
-  return `<div style="height:100%;display:grid;grid-template-rows:auto minmax(0,1fr) auto;justify-items:center">
-  <div class="n" style="--s:min(12cqw,7cqh);visibility:${s > 0 ? "visible" : "hidden"}">+</div>
-  <svg viewBox="0 0 10 100" preserveAspectRatio="none" style="width:100%;height:100%;border-block:2px solid var(--raya)">
-  ${v === null ? "" : `<rect width="10" height="100" y="${y(Math.abs(v))}" fill="var(--violeta)"/><rect width="10" height="1.4" y="${y(mejor) - .7}" fill="var(--tinta)"/>`}</svg>
-  <div class="n" style="--s:min(12cqw,7cqh);visibility:${s < 0 ? "visible" : "hidden"}">−</div></div>`;
+  const mejor = v === null ? 0 : mejorVMG(b, v < 0 ? 1 : 0, t), s = v === null ? 0 : b.tendencia;
+  const bola = (mas, si) => `<svg class="bola" viewBox="0 0 24 24" style="visibility:${si ? "visible" : "hidden"}" aria-label="${mas ? "mejora" : "empeora"}"><circle cx="12" cy="12" r="12" fill="var(--vmg)"/><path d="M5.5 12H18.5${mas ? "M12 5.5V18.5" : ""}" stroke="var(--fondo)" stroke-width="3.4"/></svg>`;
+  return `<div class="barra">${bola(true, s > 0)}<svg class="tubo" viewBox="0 0 10 100" preserveAspectRatio="none"><rect width="10" height="100" fill="var(--hueco)"/>
+  ${v === null ? "" : `<rect width="10" height="100" y="${y(Math.abs(v))}" fill="var(--vmg)"/><rect width="10" height="1.6" y="${Math.min(98.4, y(mejor) - .8)}" fill="var(--tinta)"/>`}</svg>${bola(false, s < 0)}</div>`;
 }
 const poco = f => f !== null && Math.round(f * 10) < Math.round(FONDO_AVISO * 10);
 function casillaFondo(b, t, w, h) {
   const f = dato(b, "fondo", t);
-  return `<div class="linea ${poco(f) ? "ro" : ""}"><svg style="width:min(${w * .4}cqw,${h * .4}cqh);height:min(${w * .4}cqw,${h * .4}cqh)" viewBox="0 0 24 24"><path d="M3 5L12 18L21 5" fill="none" stroke="currentColor" stroke-width="${poco(f) ? 5 : 3}"/></svg>${cifra(nf(f, 1), w, h)}<span class="t">m</span></div>`;
+  return `<div class="linea ${poco(f) ? "ro" : ""}"><svg style="width:min(${w * .4}cqw,${h * .4}cqh);height:min(${w * .4}cqw,${h * .4}cqh)" viewBox="0 0 24 24"><path d="M1 4Q3.7 1 6.5 4T12 4T17.500 4T23 4" fill="none" stroke="var(--azul)" stroke-width="2"/><path d="M12 8V12M5 15L12 22L19 15" fill="none" stroke="currentColor" stroke-width="${poco(f) ? 4 : 2.4}"/></svg>${cifra(nf(f, 1), w, h)}<span class="t">m</span></div>`;
 }
 // Visto desde popa: los guiones bajan por el lado al que escora el barco.
 function casillaEscora(b, t) {
@@ -418,27 +490,27 @@ function coordenada(v, mas, menos) {
 }
 const casilla = (titulo, c) => `<div class="c"><div class="t su">${titulo}</div>${c}</div>`;
 
+const casillaDoble = (titulo, grande, chica, ic1, ic2, w, h) => `<div class="c"><div class="t">${titulo}</div><div class="linea" style="gap:.15em">${cifra(grande, w, h)}${ic1}</div><div class="linea" style="gap:.15em">${cifra(chica, w * .5, h * .5)}${ic2}</div></div>`;
+const velocidad = (b, t, w, h) => casillaDoble(`<b>VELOCIDAD</b> ${nudos}`, nf(dato(b, "sog", t), 1), nf(dato(b, "stw", t), 1), SAT, OLA, w, h);
+const rumbo = (b, t, w, h) => casillaDoble("<b>RUMBO</b>", gr(dato(b, "cog", t)), gr(dato(b, "brujula", t)), SAT, AGUJA, w, h);
+
 const PINTA = {
   todo(b, t) {
     const v = dato(b, "vmg", t);
-    return `<div class="h todo"><div class="par">${bloqueViento(b, t, 0, 15.5, 9.5)}${bloqueViento(b, t, 1, 15.5, 9.5)}</div>
-    <div class="circ"><div class="v">${barraVMG(b, t)}</div><div class="c" style="padding:6px"><div class="esq" style="top:4px"><div class="t vi">VMG</div>${cifra(nf(v === null ? null : Math.abs(v), 1), 13, 7)}</div>
-    ${circulo(b, t)}<div class="esq t" style="bottom:4px">${dato(b, "twa", t) === null ? "" : NOMBRES[b.nombre]}</div></div></div>
-    <div class="par">${casilla("VELOCIDAD", cifra(nf(dato(b, "sog", t), 1), 20, 10) + `<div class="t">agua ${nf(dato(b, "stw", t), 1)}</div>`)}
-    ${casilla("RUMBO", cifra(gr(dato(b, "cog", t)), 20, 10) + `<div class="t">brújula ${gr(dato(b, "brujula", t))}</div>`)}</div>
+    return `<div class="h todo"><div class="par">${bloqueViento(b, t, 0, 15, 9.5)}${bloqueViento(b, t, 1, 15, 9.5)}</div>
+    <div class="circ"><div class="v">${barraVMG(b, t)}</div><div class="c" style="padding:6px"><div class="esq" style="top:4px"><div class="t vm">VMG</div>${cifra(nf(v === null ? null : Math.abs(v), 1), 13, 7)}</div>
+    ${circulo(b, t)}<div class="esq t" style="bottom:4px;font-weight:700">${dato(b, "twa", t) === null ? "" : NOMBRES[b.nombre]}</div></div></div>
+    <div class="par">${velocidad(b, t, 19, 11)}${rumbo(b, t, 19, 11)}</div>
     <div class="par"><div class="c">${casillaFondo(b, t, 15, 8.5)}</div><div class="c">${casillaEscora(b, t)}</div></div>
-    <div class="c"><div class="t linea" style="gap:1em"><span>${hora(b, t)}</span><span>${nf(dato(b, "presion", t), 1)} hPa</span></div><div class="t">${grabando(b, t)}</div></div></div>`;
+    <div class="c"><div class="t f coord">${coordenada(dato(b, "lat", t), "N", "S")} &nbsp; ${coordenada(dato(b, "lon", t), "E", "O")}</div><div class="t linea" style="gap:.9em"><span>${hora(b, t)}</span><span>${hora(b, t, true, false)} UTC</span>${grabando(b, t)}</div></div></div>`;
   },
   viento: (b, t) => `<div class="h vie"><div class="c">${circulo(b, t, true)}</div><div class="par">${bloqueViento(b, t, 0, 15, 16)}${bloqueViento(b, t, 1, 15, 16)}</div></div>`,
   vmg(b, t) {
-    const v = dato(b, "vmg", t), y = x => 300 * Math.min(1, x / VMG_TOPE), m = v === null ? 0 : mejorVMG(b, v < 0 ? 1 : 0, t);
-    const s = b.tendencia;
-    return `<div class="h vmg"><div class="c"><div class="linea">${cifra(nf(v === null ? null : Math.abs(v), 1), 50, 46)}${cifra(s > 0 ? "+" : s < 0 ? "−" : "", 22, 20, s > 0 ? "ve" : "ro")}</div><div class="t vi">nudos ${v !== null && v < 0 ? "alejándote del" : "hacia el"} viento</div></div>
-    <div class="c" style="gap:3cqh"><svg viewBox="-4 -12 308 84" style="width:90%"><rect width="${v === null ? 0 : y(Math.abs(v))}" height="60" fill="var(--violeta)"/><rect width="300" height="60" fill="none" stroke="var(--raya)" stroke-width="4"/>${m ? `<rect x="${y(m) - 3}" y="-9" width="6" height="78" fill="var(--tinta)"/>` : ""}</svg>
-    <div class="t f">Raya: el mejor de los últimos 10 min, <b>${nf(m || null, 1)}</b></div>${cifra(dato(b, "twa", t) === null ? "--" : NOMBRES[b.nombre], 13, 9)}</div></div>`;
+    const v = dato(b, "vmg", t), m = v === null ? 0 : mejorVMG(b, v < 0 ? 1 : 0, t);
+    return `<div class="h vmg"><div class="v">${barraVMG(b, t)}</div><div class="c" style="gap:2cqh"><div class="t vm" style="font-size:max(20px,3.6cqh)">VMG ${nudos}</div>${cifra(nf(v === null ? null : Math.abs(v), 1), 42, 38)}<div class="t f">${v === null ? "&nbsp;" : v < 0 ? "alejándote del viento" : "hacia el viento"}</div>
+    ${cifra(dato(b, "twa", t) === null ? "--" : NOMBRES[b.nombre], 13, 9)}<div class="t f">Raya, el mejor de 10 min: <b>${nf(m || null, 1)}</b></div></div></div>`;
   },
-  rumbo: (b, t) => `<div class="h dos rumb">${casilla("VELOCIDAD, nudos", cifra(nf(dato(b, "sog", t), 1), 50, 28) + `<div class="linea"><span class="t">agua</span>${cifra(nf(dato(b, "stw", t), 1), 15, 9)}</div>`)}
-    ${casilla("RUMBO", cifra(gr(dato(b, "cog", t)), 45, 28) + `<div class="linea"><span class="t">brújula</span>${cifra(gr(dato(b, "brujula", t)), 15, 9)}</div>`)}</div>`,
+  rumbo: (b, t) => `<div class="h dos rumb">${velocidad(b, t, 42, 26)}${rumbo(b, t, 38, 26)}</div>`,
   fondo(b, t) {
     const f = dato(b, "fondo", t);
     return `<div class="h fon"><div class="c">${casillaFondo(b, t, 38, 32)}<div class="t f">${f === null ? "Sin dato de la sonda" : `Bajo la orza: <b>${nf(Math.max(0, f - CALADO), 1)} m</b>`}</div></div><div class="c">${casillaEscora(b, t)}</div></div>`;
@@ -449,13 +521,38 @@ const PINTA = {
       const l = R0 + Math.max(1.5, L * x.p / r.tope), a = i * 5;
       return `<path d="M${punto(a - ancho, R0)}L${punto(a - ancho, l)}L${punto(a + ancho, l)}L${punto(a + ancho, R0)}Z" fill="var(--${col}${x.t})"/>`;
     }).join("");
-    const rosa = `<svg class="d" viewBox="-124 -124 248 248"><g fill="none" stroke="var(--suave)"><circle r="${R0}"/><circle r="${R0 + L / 2}"/></g>
-    ${dib(r.azul, "a", 2.4)}${dib(r.rojo, "r", 1.3)}<g fill="none" stroke="var(--tinta)" stroke-width="3"><circle r="100"/>${Array.from({length: 12}, (_, i) => `<path d="M${punto(i * 30, 100)}L${punto(i * 30, 105)}"/>`).join("")}</g>
+    const rosa = `<svg class="d" viewBox="-124 -124 248 248"><g fill="none" stroke="var(--linea)" stroke-width="1.5"><circle r="${R0}"/><circle r="${R0 + L / 2}"/></g>
+    ${dib(r.azul, "a", 2.4)}${dib(r.rojo, "r", 1.3)}<g fill="none" stroke="var(--tinta)" stroke-width="2"><circle r="100"/>${Array.from({length: 12}, (_, i) => `<path d="M${punto(i * 30, 100)}L${punto(i * 30, 105)}"/>`).join("")}</g>
     <g font-size="17" text-anchor="middle"><text y="-108">N</text><text y="121">S</text><text x="115" y="6">E</text><text x="-115" y="6">O</text><g font-size="11" font-weight="500"><text x="78" y="-79">${r.tope} %</text><text x="52" y="-47">${r.tope / 2} %</text></g></g></svg>`;
     const rola = r.rola === null ? "--" : Math.abs(r.rola) < 3 ? "ESTABLE" : `ROLA ${Math.abs(r.rola)}°`;
     return `<div class="h ros"><div class="c">${rosa}${dato(b, "brujula", t) === null ? `<div class="t ro">La Mega no manda la brújula: puede faltar calibrarla</div>` : ""}</div><div class="mitad">
-    ${casilla("AHORA", cifra(gr(dato(b, "dirViento", t)), 17, 9))}<div class="c">${cifra(rola, 10.5, 7)}<div class="t">${r.rola === null || Math.abs(r.rola) < 3 ? "&nbsp;" : r.rola > 0 ? "a la derecha" : "a la izquierda"}</div></div>
-    <div class="c"><div class="t az">DESDE INICIO</div>${cifra(gr(r.inicio), 13, 7)}${tonos("a")}</div><div class="c"><div class="t ro">ÚLTIMOS 10 MIN</div>${cifra(gr(r.diez), 13, 7)}${tonos("r")}</div></div></div>`;
+    ${casilla("AHORA", cifra(gr(dato(b, "dirViento", t)), 13, 7))}<div class="c"><div class="t az">DESDE INICIO</div>${cifra(gr(r.inicio), 13, 7)}</div><div class="c"><div class="t ro">ÚLT. 10 MIN</div>${cifra(gr(r.diez), 13, 7)}</div>
+    <div class="c"><div class="t">${rola === "--" || rola === "ESTABLE" ? "ROLE" : "ROLA"}</div>${cifra(rola.replace("ROLA ", ""), rola === "ESTABLE" ? 7.6 : 13, rola === "ESTABLE" ? 5 : 7)}<div class="t f">${r.rola === null || Math.abs(r.rola) < 3 ? "&nbsp;" : r.rola > 0 ? "a la derecha" : "a la izquierda"}</div></div>
+    <div class="c fz"><div class="t">FUERZA ${nudos}</div>${tonos("a")}${tonos("r", 1)}</div></div></div>`;
+  },
+  // Medias de un minuto de la última hora. El color de la barra es la fuerza del viento.
+  graficos(b, t) {
+    const W = $("hoja").clientWidth, H = $("hoja").clientHeight, bajo = H < 360, m0 = Math.floor(t / 60000) - 59, u = Array(60).fill(null);
+    for (const x of b.horas) if (x.m >= m0 && x.m < m0 + 60) u[x.m - m0] = x;
+    const x0 = 34, an = (W - x0 - 12) / 60, cab = bajo ? 22 : 34, banda = bajo ? 50 : 86, pie = bajo ? 32 : 46, libre = H - 2 * cab - banda - pie - 10;
+    const h1 = libre * .56, h2 = libre * .44, a1 = cab + 6, v0 = cab + h1 + 8, a2 = v0 + banda + cab, c2 = a2 + h2 / 2, sog = u.map(x => mediaHora(x, "sog")), vmg = u.map(x => mediaHora(x, "vmg")), tws = u.map(x => mediaHora(x, "tws"));
+    const par = x => 2 * Math.ceil(x / 2), T1 = par(Math.max(4, ...sog)), T2 = par(Math.max(2, ...vmg.map(Math.abs))), fz = i => `var(--a${tws[i] === null ? 1 : tono(tws[i])})`;
+    const tx = (x, y, s, q = "") => `<text x="${x.toFixed(1)}" y="${y.toFixed(1)}" ${q}>${s}</text>`, raya = (y, k = "linea", g = 1) => `<path d="M${x0} ${y.toFixed(1)}H${W - 12}" stroke="var(--${k})" stroke-width="${g}"/>`;
+    const barras = (v, base, alto, tope) => v.map((q, i) => q === null || Math.abs(q) < .03 ? "" : `<rect x="${(x0 + i * an + .4).toFixed(1)}" y="${(base - Math.max(0, q) / tope * alto).toFixed(1)}" width="${(an - .8).toFixed(1)}" height="${(Math.abs(q) / tope * alto).toFixed(1)}" fill="${fz(i)}"/>`).join("");
+    const ejes = (base, alto, tope, dos) => { let s = ""; const paso = bajo ? (dos ? tope : tope / 2) : tope > 8 ? tope / 2 : 2; for (let q = paso; q <= tope; q += paso) for (const k of dos ? [1, -1] : [1]) { const y = base - k * q / tope * alto; s += raya(y) + tx(x0 - 6, y + 5, q, 'text-anchor="end"'); } return s + tx(x0 - 6, base + 5, 0, 'text-anchor="end"'); };
+    let viento = "";
+    for (let g = 0; g < 12; g++) {
+      const q = u.slice(g * 5, g * 5 + 5).filter(Boolean), s = q.reduce((a, x) => a + x.s, 0), c = q.reduce((a, x) => a + x.c, 0), n = q.reduce((a, x) => a + x.tws[1], 0), cx = x0 + (g + .5) * 5 * an, r = Math.min(bajo ? 11 : 15, 2.3 * an);
+      if (s || c) { const a = Math.atan2(s, c) / RAD; viento += `<path transform="translate(${cx.toFixed(1)} ${v0 + (bajo ? 17 : 26)}) rotate(${a.toFixed(0)})" d="M0 ${r}L${-r * .55} ${-r}H${r * .55}Z" fill="var(--${a < 0 ? "rojo" : "verde"})"/>`; }
+      if (n) viento += tx(cx, v0 + (bajo ? 44 : 62), Math.round(q.reduce((a, x) => a + x.tws[0], 0) / n), 'text-anchor="middle"');
+    }
+    const cabeza = (y, n, v, color) => `<text x="8" y="${y}" style="font-size:${bajo ? 15 : 18}px;fill:var(--${color})">${n}<tspan style="font-size:13px;font-weight:500;fill:var(--tinta)"> nudos</tspan></text><text x="${W - 12}" y="${y + 2}" text-anchor="end" style="font-size:${bajo ? 20 : 28}px;fill:var(--${color})">${nf(v, 1)}</text>${tx(W - (bajo ? 50 : 62), y, "último min.", 'text-anchor="end" font-weight="500"')}`;
+    const yp = a2 + h2 + 18, ley = ["<4", "4-10", "10-16", ">16"].map((x, i) => `<rect x="${W * .3 + i * W * .175}" y="${yp + (bajo ? 3 : 10)}" width="20" height="11" fill="var(--a${i + 1})"/>` + tx(W * .3 + i * W * .175 + 24, yp + (bajo ? 13 : 20), x.replace("<", "&lt;"))).join("");
+    return `<svg class="graf" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Velocidad y VMG de la última hora">
+    ${cabeza(cab - (bajo ? 6 : 10), "VELOCIDAD", mediaHora(u[58], "sog"), "tinta")}${ejes(a1 + h1 - 6, h1 - 6, T1)}${barras(sog, a1 + h1 - 6, h1 - 6, T1)}${raya(a1 + h1 - 6, "tinta", 1.5)}
+    <path d="M0 ${v0}H${W}M0 ${v0 + banda}H${W}" stroke="var(--linea)" stroke-width="1.5"/>${viento}${bajo ? "" : tx(8, v0 + 80, "Viento real, proa arriba, y sus nudos", 'font-weight="500"')}
+    ${cabeza(a2 - (bajo ? 6 : 10), "VMG", vmg[58] === null ? null : Math.abs(vmg[58]), "vmg")}${bajo ? "" : tx(98, a2 - 10, "arriba, hacia el viento", 'font-weight="500"')}${ejes(c2, h2 / 2, T2, true)}${barras(vmg, c2, h2 / 2, T2)}${raya(c2, "tinta", 1.5)}
+    ${[60, 40, 20].map(q => tx(x0 + (60 - q) * an, yp - 2, "−" + q, q === 60 ? "" : 'text-anchor="middle"')).join("")}${tx(W - 12, yp - 2, "ahora", 'text-anchor="end"')}${tx(8, yp + (bajo ? 13 : 20), "Fuerza, nudos")}${ley}</svg>`;
   },
   datos: (b, t) => `<div class="h dat"><div class="c">${cifra(hora(b, t), 25, 15)}<div class="t su">${hora(b, t, true, false)} UTC</div></div>
     <div class="c" style="gap:1cqh">${cifra(coordenada(dato(b, "lat", t), "N", "S"), 13, 9)}${cifra(coordenada(dato(b, "lon", t), "E", "O"), 13, 9)}</div>
@@ -463,7 +560,7 @@ const PINTA = {
     <div class="par">${casilla("MILLAS", cifra(nf(dato(b, "millas", t), 1), 13, 7))}${casilla("CORRIENTE", `<div class="linea">${cifra(nf(dato(b, "corrVel", t), 1), 13, 7)}<span class="t">hacia ${gr(dato(b, "corrDir", t))}</span></div>`)}</div>
     <div class="c">${cifra(grabando(b, t), 9, 6)}</div></div>`
 };
-const tonos = k => `<div class="tonos">${["<4", "4-10", "10-16", ">16"].map((x, i) => `<span><i style="display:block;background:var(--${k}${i + 1})"></i>${x.replace("<", "&lt;")}</span>`).join("")}</div>`;
+const tonos = (k, rotulo) => `<div class="tonos">${["<4", "4-10", "10-16", ">16"].map((x, i) => `<span><i style="display:block;background:var(--${k}${i + 1})"></i>${rotulo ? x.replace("<", "&lt;") : ""}</span>`).join("")}</div>`;
 
 // ---- MAPA ------------------------------------------------------------------
 // Costa: © colaboradores de OpenStreetMap (licencia ODbL), a través de Overture Maps.
@@ -472,9 +569,10 @@ const TIERRA = COSTA.tierra.map(abrir), MUELLES = COSTA.muelles.map(abrir);
 const LUGARES = [[.0857, 38.6600, "Les Bassetes", 1, -1], [-.0015, 38.6290, "Campomanes", 1, -1], [.0700, 38.6383, "Puerto de Calpe", 1, -1], [.0800, 38.6325, "Peñón de Ifach", 0, 1],
   [.0295, 38.6263, "Morro de Toix", 0, 1], [.0343, 38.6345, "Puerto Blanco", 1, -1], [.0440, 38.6450, "Calpe", 0, 0], [.0880, 38.6648, "La Fustera", 0, -1], [.1390, 38.6880, "Moraira", 1, -1], [.1513, 38.6810, "Cap d'Or", 0, 1], [-.0530, 38.5900, "Altea", 1, -1]];
 const ZONA = [-.026, 38.606, .108, 38.669];            // de Campomanes a Les Bassetes
-const TONOS = {sog: [2, 4, 6], vmg: [1, 2, 3]};
+const TONOS = {sog: [1, 2, 3, 4, 5, 6], vmg: [.5, 1, 1.5, 2, 3, 4]};   // de verde claro a azul oscuro
 const KX = Math.cos(38.63 * RAD);
-const vista = {x: 0, y: 0, z: 0, seguir: false, color: "sog", viento: 1};   // z: puntos por grado de latitud
+const VISTAS = [false, true].map(carta => ({x: 0, y: 0, z: 0, seguir: false, color: "sog", viento: 1, carta}));
+let vista = VISTAS[0];   // z: puntos por grado de latitud
 let lienzo = null;
 
 function verZona() {
@@ -482,10 +580,11 @@ function verZona() {
   vista.x = (ZONA[0] + ZONA[2]) / 2; vista.y = (ZONA[1] + ZONA[3]) / 2;
   vista.z = Math.min(w / (ZONA[2] - ZONA[0]) / KX, h / (ZONA[3] - ZONA[1]));
 }
-function montarMapa() {
-  $("hoja").innerHTML = `<div id="mapa"><canvas></canvas><div class="ley" id="ley"></div>
+function montarMapa(carta) {
+  vista = VISTAS[carta ? 1 : 0];
+  $("hoja").innerHTML = `<div id="mapa" class="${carta ? "carta" : ""}"><canvas></canvas>${carta ? `<button class="ley" id="ley"></button><button class="ley" id="oficial"></button>` : `<div class="ley" id="ley"></div>`}
   <div class="bot zo"><button id="mas" aria-label="Acercar">+</button><button id="menos" aria-label="Alejar">−</button></div>
-  <div class="bot ab"><button id="mio" aria-pressed="false">Seguir</button><button id="zona">Zona</button><button id="color"></button><button id="viento"></button><button id="borrar">Borrar</button></div></div>`;
+  <div class="bot ab"><button id="mio" aria-pressed="false">Seguir</button><button id="zona">Zona</button>${carta ? `<button id="veFaros">Faros</button><button id="vePuertos">Puertos</button><button id="veMarcas">Mis marcas</button>` : `<button id="color"></button><button id="viento"></button><button id="borrar">Borrar</button>`}</div></div>${carta ? `<div id="demoras"></div><div id="ficha" hidden></div>` : `<div id="tira"></div>`}`;
   lienzo = $("mapa").firstElementChild;
   if (!vista.z) { verZona(); if (SALIDA) Object.assign(vista, {x: .062, y: 38.6345, z: Math.min(lienzo.clientWidth / .052 / KX, lienzo.clientHeight / .03)}); }
   const zoom = (f, px, py) => {
@@ -496,6 +595,7 @@ function montarMapa() {
   $("mas").onclick = () => zoom(1.6); $("menos").onclick = () => zoom(1 / 1.6);
   $("mio").onclick = () => { vista.seguir = !vista.seguir; if (vista.seguir) vista.z = Math.max(vista.z, 9000); pintarMapa(); };
   $("zona").onclick = () => { vista.seguir = false; verZona(); pintarMapa(); };
+  if (carta) { botonesCarta(); mover(zoom); pintarMapa(); return; }
   $("color").onclick = () => { vista.color = vista.color === "sog" ? "vmg" : "sog"; pintarMapa(); };
   $("viento").onclick = () => { vista.viento = (vista.viento + 1) % 3; pintarMapa(); };
   let seguro = 0;
@@ -504,9 +604,17 @@ function montarMapa() {
     const este = seguro = Date.now(); e.target.textContent = "¿Borrar? Pulsa otra vez";
     setTimeout(() => { if (seguro === este) e.target.textContent = "Borrar"; }, 4000);
   };
-  const dedos = new Map();
-  lienzo.onpointerdown = e => { lienzo.setPointerCapture(e.pointerId); dedos.set(e.pointerId, [e.offsetX, e.offsetY]); };
-  lienzo.onpointerup = lienzo.onpointercancel = e => dedos.delete(e.pointerId);
+  mover(zoom); pintarMapa();
+}
+function mover(zoom) {
+  const dedos = new Map(); let toque = null;
+  lienzo.onpointerdown = e => { lienzo.setPointerCapture(e.pointerId); dedos.set(e.pointerId, [e.offsetX, e.offsetY]); toque = dedos.size === 1 ? [e.offsetX, e.offsetY, Date.now()] : null; };
+  lienzo.onpointercancel = e => { dedos.delete(e.pointerId); toque = null; };
+  lienzo.onpointerup = e => {
+    dedos.delete(e.pointerId);
+    if (vista.carta && toque && Date.now() - toque[2] < 600 && Math.hypot(e.offsetX - toque[0], e.offsetY - toque[1]) < 9) tocar(e.offsetX, e.offsetY);
+    toque = null;
+  };
   lienzo.onpointermove = e => {
     const a = dedos.get(e.pointerId); if (!a) return;
     const n = [e.offsetX, e.offsetY];
@@ -520,7 +628,6 @@ function montarMapa() {
     dedos.set(e.pointerId, n); pedirMapa();
   };
   lienzo.onwheel = e => { e.preventDefault(); zoom(e.deltaY < 0 ? 1.15 : 1 / 1.15, e.offsetX, e.offsetY); };
-  pintarMapa();
 }
 // Flecha de viento: viene de "de" (grados desde el norte) y la punta mira a (x, y).
 // Aparente azul y llena; real naranja y hueca. Los nudos, en la cola.
@@ -533,6 +640,15 @@ function flecha(c, x, y, de, nudos, real, k, hueco, col) {
   c.strokeStyle = col("fondo"); c.lineWidth = 4; c.fillStyle = col(real ? "naranja" : "azul");
   c.strokeText(Math.round(nudos), n[0], n[1] + 5); c.fillText(Math.round(nudos), n[0], n[1] + 5);
 }
+// Las dos flechas juntas. Si vienen casi del mismo sitio se apartan de lado, sin cambiar
+// su dirección, para que se vean las dos y sus números.
+function pareja(c, x, y, ap, re, k, hueco, col) {
+  if (!ap || !re) { if (ap) flecha(c, x, y, ...ap, false, k, hueco, col); if (re) flecha(c, x, y, ...re, true, k, hueco, col); return; }
+  const dif = a180(ap[0] - re[0]), lado = dif < 0 ? -1 : 1, medio = (re[0] + dif / 2) * RAD;
+  const falta = Math.max(0, 19 * k - 2 * hueco * Math.sin(Math.abs(dif) / 2 * RAD)) / 2 * lado;
+  const dx = Math.cos(medio) * falta, dy = Math.sin(medio) * falta;
+  flecha(c, x + dx, y + dy, ...ap, false, k, hueco, col); flecha(c, x - dx, y - dy, ...re, true, k, hueco, col);
+}
 // Una flecha cada tanto (según lo cerca que se mire), con la media de su tramo.
 function flechasRuta(c, ruta, X, Y, w, h, col, bote) {
   const puestas = [], lista = [];
@@ -540,7 +656,7 @@ function flechasRuta(c, ruta, X, Y, w, h, col, bote) {
   let largo = 0, tramo = [];
   for (let i = 1; i < ruta.length; i++) {
     const p = ruta[i - 1], q = ruta[i];
-    if (q[2] - p[2] > 60000 || q[2] < p[2]) { largo = 0; tramo = []; continue; }
+    if (corte(p, q)) { largo = 0; tramo = []; continue; }
     largo += Math.hypot(X(q[1]) - X(p[1]), Y(q[0]) - Y(p[0])); tramo.push(q);
     if (largo < 64) continue;
     const m = tramo[tramo.length >> 1], x = X(m[1]), y = Y(m[0]), r = media(tramo, 5), a = media(tramo, 7);
@@ -553,8 +669,7 @@ function flechasRuta(c, ruta, X, Y, w, h, col, bote) {
     if (puestas.some(o => Math.hypot(o[0] - cx, o[1] - cy) < (vista.viento === 2 ? 52 : 40))) continue;
     if (bote && Math.hypot(bote[0] - cx, bote[1] - cy) < 72) continue;
     puestas.push([cx, cy]);
-    if (vista.viento === 2 && a) flecha(c, x, y, a[0], a[1], false, 1, 5, col);
-    flecha(c, x, y, r[0], r[1], true, 1, 5, col);
+    pareja(c, x, y, vista.viento === 2 ? a : null, r, 1, 5, col);
   }
   return puestas;
 }
@@ -573,15 +688,17 @@ function pintarMapa() {
   c.beginPath(); for (const r of TIERRA) { r.forEach((p, i) => i ? c.lineTo(X(p[0]), Y(p[1])) : c.moveTo(X(p[0]), Y(p[1]))); c.closePath(); }
   c.fillStyle = col("tierra"); c.fill("evenodd"); c.strokeStyle = col("costa"); c.lineWidth = 1.5; c.stroke();
   if (vista.z > 40000) { c.beginPath(); for (const r of MUELLES) r.forEach((p, i) => i ? c.lineTo(X(p[0]), Y(p[1])) : c.moveTo(X(p[0]), Y(p[1]))); c.lineWidth = 2; c.stroke(); }
-  // Recorrido. Si faltan datos más de un minuto, la línea se corta: no se inventa el tramo.
-  const lim = TONOS[vista.color], k = vista.color === "sog" ? 3 : 4, tramos = [new Path2D, new Path2D, new Path2D, new Path2D];
+  if (vista.carta) { pintarCarta(c, X, Y, w, h, col, lat, lon, t); return; }
+  // Recorrido. Donde hubo un salto o faltaron datos, la línea se corta: no se inventa el tramo.
+  const lim = TONOS[vista.color], k = vista.color === "sog" ? 3 : 4, tramos = Array.from({length: 7}, () => new Path2D), borde = new Path2D;
   for (let i = 1; i < b.ruta.length; i++) {
     const p = b.ruta[i - 1], q = b.ruta[i], v = q[k];
-    if (q[2] - p[2] > 60000 || q[2] < p[2] || v === null) continue;
+    if (corte(p, q) || v === null) continue;
     const g = tramos[lim.filter(l => Math.abs(v) >= l).length];
-    g.moveTo(X(p[1]), Y(p[0])); g.lineTo(X(q[1]), Y(q[0]));
+    for (const z of [g, borde]) { z.moveTo(X(p[1]), Y(p[0])); z.lineTo(X(q[1]), Y(q[0])); }
   }
-  c.lineWidth = 4; tramos.forEach((g, i) => { c.strokeStyle = col("t" + (i + 1)); c.stroke(g); });
+  c.lineWidth = 6.5; c.strokeStyle = document.documentElement.dataset.modo === "noche" ? "#000" : "#333"; c.stroke(borde);
+  c.lineWidth = 4.5; tramos.forEach((g, i) => { c.strokeStyle = col("g" + (i + 1)); c.stroke(g); });
   const flechas = vista.viento ? flechasRuta(c, b.ruta, X, Y, w, h, col, lat === null ? null : [X(lon), Y(lat)]) : [];
   // Nombres, sin montarse unos en otros
   const cajas = flechas.map(([x, y]) => [x - 17, y - 17, x + 17, y + 17]); c.font = "600 13px system-ui,sans-serif"; c.textAlign = "center"; c.lineWidth = 4;
@@ -596,23 +713,506 @@ function pintarMapa() {
   }
   if (lat !== null) {
     const proa = dato(b, "brujula", t), r = proa ?? dato(b, "cog", t) ?? 0;
-    if (vista.viento && proa !== null) for (const [a, v, real] of [["awa", "aws", false], ["twa", "tws", true]]) {
-      const an = dato(b, a, t), ve = dato(b, v, t);
-      if (an !== null && ve !== null) flecha(c, X(lon), Y(lat), a360(proa + an), ve, real, 1.45, 20, col);
+    if (vista.viento && proa !== null) {
+      const de = (a, v) => { a = dato(b, a, t); v = dato(b, v, t); return a === null || v === null ? null : [a360(proa + a), v]; };
+      pareja(c, X(lon), Y(lat), de("awa", "aws"), de("twa", "tws"), 1.45, 20, col);
     }
-    c.save(); c.translate(X(lon), Y(lat)); c.rotate(r * RAD); c.beginPath(); c.moveTo(0, -17); c.lineTo(10, 13); c.lineTo(0, 7); c.lineTo(-10, 13); c.closePath();
-    c.lineWidth = 5; c.strokeStyle = col("fondo"); c.stroke(); c.fillStyle = col("tinta"); c.fill(); c.restore();
+    pintarBarco(c, X(lon), Y(lat), r, col);
   }
   $("color").textContent = vista.color === "sog" ? "Velocidad" : "VMG";
   $("viento").textContent = ["Viento: no", "Viento: real", "Viento: los dos"][vista.viento];
+  pintarEscala(c, w, h, col);
+  const by = h - ($("mapa").querySelector(".ab").offsetHeight + 36);
+  c.font = "500 11px system-ui,sans-serif"; c.textAlign = "right"; c.lineWidth = 4; c.fillStyle = col("tinta"); c.strokeStyle = col("fondo"); for (const m of ["strokeText", "fillText"]) c[m]("No es una carta náutica · Costa © OpenStreetMap", w - 8, by + 18);
+  const u = vista.color === "sog" ? "Velocidad" : "VMG";
+  $("ley").innerHTML = `${u}, nudos<div class="esc">${tramos.map((_, i) => `<i style="background:var(--g${i + 1})"></i>`).join("")}</div><div class="esq2">${[0, ...lim].map(q => `<span>${String(q).replace(".", ",").replace("0,", ",")}</span>`).join("")}</div>`;
+  $("tira").innerHTML = [["VELOC.", nf(dato(b, "sog", t), 1)], ["RUMBO", gr(dato(b, "cog", t))], ["FONDO, m", nf(dato(b, "fondo", t), 1), poco(dato(b, "fondo", t))], ["MILLAS", nf(dato(b, "millas", t), 1)]].map(([n, v, ro]) => `<div class="c"><div class="t">${n}</div><div class="n ${ro ? "ro" : ""}">${v}</div></div>`).join("");
+  $("mio").setAttribute("aria-pressed", vista.seguir);
+}
+function pintarBarco(c, x, y, r, col) {
+  c.save(); c.translate(x, y); c.rotate(r * RAD); c.beginPath(); c.moveTo(0, -17); c.lineTo(10, 13); c.lineTo(0, 7); c.lineTo(-10, 13); c.closePath();
+  c.lineWidth = 5; c.strokeStyle = col("fondo"); c.stroke(); c.fillStyle = col("tinta"); c.fill(); c.restore();
+}
+function pintarEscala(c, w, h, col) {
   // Escala, en millas náuticas: una milla es un minuto de latitud
   const mi = [.05, .1, .25, .5, 1, 2, 5].filter(m => m / 60 * vista.z < 130).pop() || .05, l = mi / 60 * vista.z, bx = w - 14 - l, by = h - ($("mapa").querySelector(".ab").offsetHeight + 36);
   c.strokeStyle = col("tinta"); c.fillStyle = col("tinta"); c.lineWidth = 3; c.beginPath(); c.moveTo(bx, by - 6); c.lineTo(bx, by); c.lineTo(bx + l, by); c.lineTo(bx + l, by - 6); c.stroke();
   c.textAlign = "right"; c.fillText(String(mi).replace(".", ",") + (mi === 1 ? " milla" : " millas"), w - 12, by - 9);
-  c.font = "500 11px system-ui,sans-serif"; c.strokeStyle = col("fondo"); for (const m of ["strokeText", "fillText"]) c[m]("No es una carta náutica · Costa © OpenStreetMap", w - 8, by + 18);
-  const u = vista.color === "sog" ? "Velocidad" : "VMG";
-  $("ley").innerHTML = `${u}, nudos<br><i style="background:var(--t1)"></i>&lt;${lim[0]}<i style="background:var(--t2)"></i>${lim[0]}-${lim[1]}<i style="background:var(--t3)"></i>${lim[1]}-${lim[2]}<i style="background:var(--t4)"></i>&gt;${lim[2]}`;
-  $("mio").setAttribute("aria-pressed", vista.seguir);
+}
+
+const POLAR = {"barco": "Decisión 7,5", "estado": "provisional", "fecha": "2026-12-26", "aviso": "Polar estimada, no medida · Decisión 7,5", "tws": [6, 8, 10, 12, 14, 16, 20], "curvas": {"genova": {"twa": [40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 90, 95, 100, 105, 110, 115, 120, 125, 130, 135, 140, 145, 150, 155, 160, 165, 170, 175, 180], "v": [[3.22, 4.25, 5.0, 5.52, 5.79, 5.87, 5.75], [3.73, 4.71, 5.52, 5.89, 6.09, 6.17, 6.07], [4.08, 5.0, 5.78, 6.05, 6.29, 6.42, 6.33], [4.29, 5.24, 5.9, 6.17, 6.42, 6.6, 6.54], [4.4, 5.47, 5.97, 6.26, 6.51, 6.75, 6.74], [4.48, 5.64, 6.05, 6.34, 6.57, 6.9, 6.96], [4.54, 5.71, 6.11, 6.42, 6.62, 6.99, 7.19], [4.57, 5.72, 6.14, 6.46, 6.65, 7.02, 7.42], [4.57, 5.72, 6.15, 6.48, 6.67, 7.02, 7.77], [4.54, 5.69, 6.12, 6.46, 6.67, 6.98, 8.04], [4.47, 5.64, 6.06, 6.4, 6.64, 6.9, 7.94], [4.37, 5.54, 5.98, 6.32, 6.59, 6.81, 7.67], [4.24, 5.34, 5.87, 6.21, 6.52, 6.73, 7.49], [4.09, 5.08, 5.76, 6.1, 6.45, 6.67, 7.4], [3.88, 4.83, 5.65, 5.99, 6.34, 6.6, 7.33], [3.63, 4.6, 5.51, 5.86, 6.21, 6.51, 7.25], [3.37, 4.4, 5.3, 5.74, 6.07, 6.4, 7.13], [3.14, 4.21, 5.03, 5.63, 5.95, 6.29, 7.0], [2.95, 4.04, 4.82, 5.56, 5.87, 6.2, 6.9], [2.82, 3.89, 4.69, 5.51, 5.83, 6.14, 6.84], [2.74, 3.78, 4.61, 5.46, 5.81, 6.12, 6.8], [2.67, 3.68, 4.52, 5.38, 5.79, 6.1, 6.76], [2.6, 3.58, 4.44, 5.28, 5.77, 6.08, 6.73], [2.55, 3.51, 4.38, 5.19, 5.74, 6.06, 6.71], [2.52, 3.47, 4.34, 5.14, 5.72, 6.04, 6.7], [2.5, 3.44, 4.31, 5.11, 5.7, 6.03, 6.69], [2.48, 3.41, 4.29, 5.08, 5.69, 6.01, 6.68], [2.48, 3.4, 4.28, 5.06, 5.68, 6.01, 6.68], [2.47, 3.4, 4.28, 5.06, 5.68, 6.01, 6.68]]}, "spi": {"twa": [80, 85, 90, 95, 100, 105, 110, 115, 120, 125, 130, 135, 140, 145, 150, 155, 160, 165, 170, 175, 180], "v": [[5.09, 5.78, 6.37, 6.58, 6.73, 7.12, null], [5.22, 5.89, 6.49, 6.68, 6.76, 7.17, null], [5.32, 5.97, 6.59, 6.83, 6.84, 7.13, null], [5.4, 6.02, 6.69, 7.05, 7.07, 7.15, null], [5.43, 6.05, 6.76, 7.26, 7.38, 7.34, null], [5.42, 6.04, 6.77, 7.39, 7.73, 7.68, null], [5.38, 6.0, 6.73, 7.42, 8.03, 8.08, null], [5.29, 5.93, 6.65, 7.32, 8.11, 8.35, null], [5.16, 5.83, 6.54, 7.15, 7.98, 8.56, null], [5.01, 5.7, 6.42, 7.0, 7.76, 8.82, null], [4.83, 5.55, 6.28, 6.86, 7.51, 8.79, null], [4.62, 5.38, 6.14, 6.71, 7.27, 8.44, null], [4.4, 5.17, 5.97, 6.55, 7.06, 8.07, null], [4.15, 4.92, 5.77, 6.38, 6.89, 7.78, null], [3.88, 4.66, 5.57, 6.23, 6.73, 7.49, null], [3.64, 4.44, 5.38, 6.07, 6.57, 7.23, null], [3.46, 4.25, 5.2, 5.92, 6.43, 7.03, null], [3.32, 4.1, 5.04, 5.79, 6.32, 6.89, null], [3.23, 3.99, 4.93, 5.69, 6.24, 6.8, null], [3.17, 3.93, 4.87, 5.64, 6.19, 6.75, null], [3.15, 3.91, 4.84, 5.62, 6.17, 6.74, null]]}}};
+// ---- HOJA DE POLARES --------------------------------------------------------
+// POLAR (polar.json): {barco, estado, tws: [...], curvas: {genova: {twa, v}, spi: {twa, v}}}
+// v[i][j] = nudos en el agua con el ángulo twa[i] y el viento real tws[j]. null = sin dato.
+const POLAR_MEDIA = 10, POLAR_ESTELA = 300;   // segundos de la media y de la estela
+let vela = "genova";
+const curvaPolar = () => POLAR.curvas[vela] || POLAR.curvas.genova;
+
+// Los dos valores de la lista entre los que cae x, y cuánto se acerca al segundo.
+function entre(l, x) {
+  if (x < l[0] || x > l[l.length - 1]) return null;
+  let i = l.findIndex(y => y >= x); if (l[i] === x) return [i, i, 0];
+  return [i - 1, i, (x - l[i - 1]) / (l[i] - l[i - 1])];
+}
+// Velocidad que da la polar, en línea recta entre los datos vecinos. Nunca prolonga la tabla.
+function leerPolar(c, twa, tws) {
+  const a = Math.abs(twa), W = POLAR.tws, j = entre(W, tws);
+  if (!j) return {no: tws < W[0] ? `Menos de ${W[0]} nudos de viento` : `Más de ${W[W.length - 1]} nudos de viento`};
+  const con = c.twa.filter((_, k) => c.v[k][j[0]] !== null && c.v[k][j[1]] !== null), i = entre(c.twa, a);
+  if (!con.length) return {no: "Sin dato con este viento"};
+  if (a < con[0]) return {no: `Sin dato por debajo de ${con[0]}°`};
+  if (a > con[con.length - 1]) return {no: `Sin dato por encima de ${con[con.length - 1]}°`};
+  const q = (k, l) => c.v[k][l], fila = k => q(k, j[0]) === null || q(k, j[1]) === null ? null : q(k, j[0]) + (q(k, j[1]) - q(k, j[0])) * j[2];
+  const x = fila(i[0]), y = fila(i[1]);
+  return x === null || y === null ? {no: "Sin dato a este ángulo"} : {v: x + (y - x) * i[2]};
+}
+// Una vez por segundo: guarda la muestra, y cada 10 segundos un punto de la estela.
+function apuntarPolar(b, t) {
+  const p = b.pol ||= {m: [], e: [], t: 0}, twa = dato(b, "twa", t), tws = dato(b, "tws", t), stw = dato(b, "stw", t), sog = dato(b, "sog", t);
+  p.m = p.m.filter(x => x[0] > t - POLAR_MEDIA * 1000 && x[0] < t);
+  if (twa !== null && tws !== null && (stw ?? sog) !== null) p.m.push([t, twa, tws, stw ?? sog, stw !== null]);
+  p.e = p.e.filter(x => x[0] > t - POLAR_ESTELA * 1000 && x[0] < t);
+  const m = mediaPolar(b, t);
+  if (m && (t - p.t >= 10000 || t < p.t)) { p.t = t; p.e.push([t, m.twa, m.v]); }
+}
+function mediaPolar(b, t) {
+  const todo = (b.pol?.m || []).filter(x => x[0] > t - POLAR_MEDIA * 1000 && x[0] <= t); if (!todo.length) return null;
+  const agua = todo[todo.length - 1][4], m = todo.filter(x => x[4] === agua);   // no se mezclan agua y GPS
+  if (m.length < 5) return null;
+  const n = k => m.reduce((s, x) => s + x[k], 0) / m.length;
+  return {twa: Math.atan2(m.reduce((s, x) => s + Math.sin(x[1] * RAD), 0), m.reduce((s, x) => s + Math.cos(x[1] * RAD), 0)) / RAD, tws: n(2), v: n(3), agua};
+}
+
+function montarPolar() {
+  $("hoja").innerHTML = `<div class="h pol" id="polar"><div class="par" id="polN"></div><div class="vela" role="group" aria-label="Vela de proa">${[["genova", "Génova"], ["spi", "Spinnaker"]].map(([k, n]) => `<button data-vela="${k}">${n}</button>`).join("")}</div><div id="polD"></div><div class="c" id="polP"></div></div>`;
+  $("polar").querySelectorAll("button").forEach(x => { x.onclick = () => { vela = x.dataset.vela; memoria.poner("barco-vela", vela); pintarPolar(); }; });
+  pintarPolar();
+}
+function pintarPolar() {
+  if (!$("polar")) return montarPolar();
+  const t = ahora(), m = mediaPolar(barco, t), c = curvaPolar(), r = m && leerPolar(c, m.twa, m.tws), por = r && r.v ? Math.round(100 * m.v / r.v) : null;
+  $("polar").querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x.dataset.vela === vela));
+  $("polN").innerHTML = `<div class="c"><div class="t"><b>DE LA POLAR</b></div>${por === null ? `<div class="t f nohay">${m ? r.no : "Falta el viento real o la velocidad"}</div>` : cifra(por + " %", 20, 10.5)}</div>
+  <div class="c vas"><div class="linea"><span class="t">Vas a</span>${cifra(nf(m && m.v, 1), 13, 6.6)}${m && !m.agua ? SAT : OLA}</div><div class="linea"><span class="t">La polar da</span>${cifra(nf(r && r.v ? r.v : null, 1), 13, 6.6)}<span class="nu">nudos</span></div></div>`;
+  $("polP").innerHTML = `<div class="t">${m ? `Viento real <b>${nf(m.tws, 1)}</b> ${nudos} a <b class="${lado(m.twa)}">${Math.abs(Math.round(m.twa))}°</b>` : "Sin viento real"}</div><div class="t f av">${POLAR.curvas[vela] ? POLAR.aviso : "Falta la curva de spinnaker: se usa la misma"}</div>`;
+  $("polD").innerHTML = dibujoPolar(c, m, r, barco.pol ? barco.pol.e : [], t);
+}
+function dibujoPolar(c, m, r, estela, t) {
+  const W = $("polD").clientWidth, H = $("polD").clientHeight, T = POLAR.tws, xy = (a, v) => [v * Math.sin(a * RAD), -v * Math.cos(a * RAD)];
+  // Encuadre: caben todas las curvas de las dos velas, para que no salte al cambiar de vela.
+  let mx = 4, arr = 4, aba = 4, tope = 0;
+  for (const q of Object.values(POLAR.curvas)) q.twa.forEach((a, i) => q.v[i].forEach(v => { if (v !== null) { const [x, y] = xy(a, v); mx = Math.max(mx, x); arr = Math.max(arr, -y); aba = Math.max(aba, y); tope = Math.max(tope, v); } }));
+  const k = Math.min((W / 2 - 14) / mx, (H - 44) / (arr + aba)), cx = W / 2, cy = 20 + arr * k + (H - 44 - (arr + aba) * k) / 2;
+  const P = (a, v) => { const [x, y] = xy(a, v); return [cx + x * k, cy + y * k]; }, f = p => p[0].toFixed(1) + "," + p[1].toFixed(1);
+  let s = "", n = "";
+  const paso = tope > 9 ? 4 : 2, lejos = Math.ceil(Math.hypot(W, H) / k);
+  for (let v = paso; v <= tope + paso; v += paso) { s += `<circle cx="${cx}" cy="${cy}" r="${(v * k).toFixed(1)}"/>`; const y = cy - v * k; if (y > 26) n += `<text class="ej" x="${cx}" y="${y + 4}" text-anchor="middle">${v}</text>`; }
+  for (let a = 0; a < 360; a += 30) {
+    s += `<path d="M${cx},${cy}L${f(P(a, lejos))}"/>`; if (a % 180 === 0) continue;
+    const [sx, sy] = xy(a, 1), l = Math.min((W / 2 - 15) / Math.abs(sx), Math.abs(sy) < .01 ? 1e9 : (sy < 0 ? cy - 12 : H - cy - 10) / Math.abs(sy));
+    n += `<text class="ej" x="${(cx + sx * l).toFixed(1)}" y="${(cy + sy * l + 4).toFixed(1)}" text-anchor="middle">${a > 180 ? 360 - a : a}°</text>`;
+  }
+  const j = m && entre(T, m.tws), cerca = !m ? [] : j ? [j[0], j[1]] : [m.tws < T[0] ? 0 : T.length - 1];
+  const linea = (w, l) => { let d = "", abre = true; c.twa.forEach((a, i) => { const v = c.v[i][w]; if (v === null) { abre = true; return; } d += (abre ? "M" : "L") + f(P(l * a, v)); abre = false; }); return d; };
+  let tenue = "", viva = "", rot = "", rotV = "";
+  T.forEach((w, i) => {
+    const d = linea(i, 1) + linea(i, -1), si = cerca.includes(i); if (!d) return;
+    if (si) viva += d; else tenue += d;
+    const z = c.twa.filter((_, q) => c.v[q][i] !== null).pop(), v = c.v[c.twa.indexOf(z)][i], a = z <= 165 ? z + (si ? 9 : 7) : 180;   // si la curva llega a popa, un solo rótulo en el centro
+    if (H < 300 && !si) return;
+    for (const l of a === 180 ? [1] : [1, -1]) { const p = P(l * a, v); const x = `<text class="${si ? "cv si" : "cv"}" x="${p[0].toFixed(1)}" y="${(p[1] + 5).toFixed(1)}" text-anchor="middle">${w}</text>`; if (si) rotV += x; else rot += x; }
+  });
+  const cola = estela.map(([q, a, v]) => { const p = P(a, v); return `<circle cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="3" fill="var(--naranja)" opacity="${(.15 + .6 * (1 - (t - q) / (POLAR_ESTELA * 1000))).toFixed(2)}"/>`; }).join("");
+  let yo = "";
+  if (m) {
+    const p = P(m.twa, m.v), o = r.v ? P(m.twa, r.v) : null;
+    if (o) yo += `<path d="M${f(p)}L${f(o)}" stroke="var(--tinta)" stroke-width="2" stroke-dasharray="4 4"/><circle cx="${o[0].toFixed(1)}" cy="${o[1].toFixed(1)}" r="8" fill="var(--fondo)" stroke="var(--tinta)" stroke-width="3"/>`;
+    yo += `<circle id="yo" cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="10" fill="var(--naranja)" stroke="var(--fondo)" stroke-width="3"/>`;
+  }
+  return `<svg class="graf" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Polares del barco"><g fill="none" stroke="var(--linea)" stroke-width="1" opacity=".55">${s}</g>
+  <path d="M${cx - 8} 2H${cx + 8}L${cx} 16Z" fill="var(--azul)"/><g fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="${tenue}" stroke="var(--tenue)" stroke-width="2"/><path d="${viva}" stroke="var(--azul)" stroke-width="4.5"/></g>${n}${rot}${rotV}${cola}${yo}</svg>`;
+}
+
+const CARTA = {"fecha":"26-12-2026","senales":[{"t":"faro","lat":38.56334,"lon":-0.049708,"n":"Faro del Albir","c":"blanca","l":"3 destellos cada 27 s","a":15,"r":"septiembre de 2024","o":1},{"t":"faro","lat":38.732776,"lon":0.230281,"n":"Cabo de la Nao","c":"blanca","l":"1 destello cada 5 s","a":23,"r":"agosto de 2025","o":1},{"t":"faro","lat":38.803167,"lon":0.1973,"n":"Cabo de San Antonio","c":"blanca","l":"4 destellos cada 20 s","a":26,"r":"agosto de 2025","o":1},{"t":"luz","lat":38.585983,"lon":-0.05405,"n":"Altea, verde","c":"verde","l":"1 destello cada 3 s","a":5,"r":"septiembre de 2024","p":"Puerto de Altea","o":1},{"t":"luz","lat":38.588033,"lon":-0.054883,"n":"Altea, roja","c":"roja","l":"1 destello cada 3 s","a":3,"r":"septiembre de 2024","p":"Puerto de Altea","o":1},{"t":"luz","lat":38.614167,"lon":-0.031779,"n":"L'Olla, verde","c":"verde","l":"4 destellos cada 11 s","a":1,"r":"agosto de 2025","d":"La carta oficial dice que está apagada temporalmente.","p":"L'Olla de Altea","o":1},{"t":"luz","lat":38.614033,"lon":-0.03205,"n":"L'Olla, roja","c":"roja","l":"2 destellos cada 9 s","r":"julio de 2019","f":"2011 (lista de luces de EE. UU.)","d":"La carta oficial no trae esta luz.","p":"L'Olla de Altea"},{"t":"luz","lat":38.623287,"lon":-0.018548,"n":"Mary Montaña, verde","c":"verde","l":"3 destellos cada 9 s","a":3,"r":"septiembre de 2024","p":"Mary Montaña","o":1},{"t":"luz","lat":38.623683,"lon":-0.018917,"n":"Mary Montaña, roja","c":"roja","l":"3 destellos cada 9 s","a":1,"r":"septiembre de 2024","p":"Mary Montaña","o":1},{"t":"luz","lat":38.628833,"lon":-0.0047,"n":"Campomanes, verde","c":"verde","l":"2 destellos cada 7 s","a":5,"r":"septiembre de 2024","p":"Campomanes","o":1},{"t":"luz","lat":38.6295,"lon":-0.004004,"n":"Campomanes, roja","c":"roja","l":"2 destellos cada 7 s","a":1,"r":"septiembre de 2024","p":"Campomanes","o":1},{"t":"luz","lat":38.628667,"lon":0.000233,"n":"Campomanes, punta este","c":"blanca","l":"6 centelleos y 1 destello largo cada 15 s","a":3,"r":"septiembre de 2024","o":1},{"t":"luz","lat":38.635267,"lon":0.035283,"n":"Puerto Blanco, verde","c":"verde","l":"1 destello cada 5 s","a":1,"r":"septiembre de 2024","p":"Puerto Blanco","o":1},{"t":"luz","lat":38.635212,"lon":0.035806,"n":"Puerto Blanco, roja","c":"roja","l":"1 destello cada 5 s","a":3,"r":"septiembre de 2024","p":"Puerto Blanco","o":1},{"t":"luz","lat":38.636083,"lon":0.067533,"n":"Calpe, verde","c":"verde","l":"4 destellos cada 11 s","a":5,"r":"septiembre de 2024","p":"Puerto de Calpe","o":1},{"t":"luz","lat":38.63705,"lon":0.069233,"n":"Calpe, roja","c":"roja","l":"4 destellos cada 11 s","a":3,"r":"septiembre de 2024","p":"Puerto de Calpe","o":1},{"t":"luz","lat":38.660214,"lon":0.085786,"n":"Les Bassetes, verde","c":"verde","r":"julio de 2018","d":"La carta oficial no trae esta luz: solo la roja.","p":"Les Bassetes"},{"t":"luz","lat":38.6602,"lon":0.086,"n":"Les Bassetes, roja","c":"roja","l":"3 destellos cada 9 s","a":3,"r":"agosto de 2025","p":"Les Bassetes","o":1},{"t":"luz","lat":38.685914,"lon":0.138521,"n":"Moraira, verde","c":"verde","l":"2 destellos cada 7 s","a":3,"r":"agosto de 2025","p":"Moraira","o":1},{"t":"luz","lat":38.685035,"lon":0.139332,"n":"Moraira, roja","c":"roja","l":"2 destellos cada 7 s","a":5,"r":"agosto de 2025","p":"Moraira","o":1},{"t":"luz","lat":38.794867,"lon":0.18715,"n":"Jávea, verde","c":"verde","l":"4 destellos cada 11 s","a":5,"r":"agosto de 2025","p":"Jávea","o":1},{"t":"luz","lat":38.7961,"lon":0.186017,"n":"Jávea, roja","c":"roja","l":"4 destellos cada 11 s","a":3,"r":"agosto de 2025","p":"Jávea","o":1},{"t":"luz","lat":38.795325,"lon":0.186869,"n":"Jávea, verde interior","c":"verde","l":"1 destello cada 3 s","a":3,"r":"agosto de 2025","o":1},{"t":"boya","lat":38.802583,"lon":0.202067,"n":"Boya n.º 4 de San Antonio","r":"agosto de 2025","d":"Solo está de junio a septiembre.","o":1},{"t":"boya","lat":38.615883,"lon":0.031233,"n":"Granja Calpe, noroeste","c":"amarilla","l":"1 destello cada 5 s","a":3,"r":"septiembre de 2024","o":1},{"t":"boya","lat":38.617833,"lon":0.037033,"n":"Granja Calpe, norte","c":"amarilla","l":"1 destello cada 5 s","a":3,"r":"septiembre de 2024","o":1},{"t":"boya","lat":38.619733,"lon":0.042883,"n":"Granja Calpe, noreste","c":"amarilla","l":"1 destello cada 5 s","a":3,"r":"septiembre de 2024","o":1},{"t":"boya","lat":38.615583,"lon":0.0451,"n":"Granja Calpe, este","c":"amarilla","l":"1 destello cada 5 s","a":3,"r":"septiembre de 2024","o":1},{"t":"boya","lat":38.613667,"lon":0.039167,"n":"Granja Calpe, sur","c":"amarilla","l":"1 destello cada 5 s","a":3,"r":"septiembre de 2024","o":1},{"t":"boya","lat":38.61175,"lon":0.033467,"n":"Granja Calpe, suroeste","c":"amarilla","l":"1 destello cada 5 s","a":3,"r":"septiembre de 2024","o":1},{"t":"boya","lat":38.575333,"lon":-0.03155,"n":"Granja Altea, norte","c":"amarilla","l":"1 destello cada 5 s","a":3,"r":"septiembre de 2024","o":1},{"t":"boya","lat":38.573,"lon":-0.0282,"n":"Granja Altea, este","c":"amarilla","l":"1 destello cada 5 s","a":3,"r":"septiembre de 2024","o":1},{"t":"boya","lat":38.568617,"lon":-0.03315,"n":"Granja Altea, sur","c":"amarilla","l":"1 destello cada 5 s","a":3,"r":"septiembre de 2024","o":1},{"t":"boya","lat":38.571033,"lon":-0.036733,"n":"Granja Altea, oeste","c":"amarilla","l":"1 destello cada 5 s","a":3,"r":"septiembre de 2024","o":1},{"t":"boya","lat":38.61455,"lon":0.031633,"n":"Boya de medidas ODAS WKB 551","c":"amarilla","l":"5 destellos cada 20 s","a":3,"r":"septiembre de 2024","o":1}],"fondos":[{"m":10,"l":[[22596,3874948,164,-256,105,-56,88,-21],[23387,3874536,9,-109,-57,-104,78,-104,-88,-110],[23491,3873916,23,-114,-24,-208,-105,-39,-70,-65,-27,-105,-55,-84],[22818,3873131,-162,-18,-104,-78,-104,-29,-104,-71,-313,-19,-104,-28,-95,-113],[21264,3872968,-170,85,-104,-89,-105,-6,-104,72,-104,14,-104,-20,-122,-55,-86,-119,-105,-24,-104,16,-181,-82,-25,-94],[19993,3872482,-45,-73,-208,-39,-105,-69,-416,-29,-104,-75,-209,-26,-312,-287,-313,-33,-104,-99,-27,-54],[18137,3871655,-64,-104,-250,-249,-63,-53,-104,-27,-208,-194,-314,-38,-269,-105,-42,-34,-32,-174,-166,-208,-31,-104,-109,-209,-79,-74,-104,-36,-417,-382,-104,-45,-59,-153],[15739,3869350,7,-131,-86,-209,-49,-416,-38,-46,-113,-58,-42,-209,-178,-208,-42,-104,-42,-37,-104,-31,-104,-69,-104,1,-33,20],[14622,3868045,-195,101,-208,76,-313,42,-208,61,-208,2,-625,-178,-313,-170,-312,-130,-281,-193,-245,-312,-99,-86,-209,-56,-208,-21,-208,21,-521,-26,-145,-41,-376,-234,-114,-78,-217,-208,-190,-134,-104,-222,-104,-104,-96,-165,-217,-286,-104,-68,-117,-167,-300,-343,-208,-382,-168,-525,-42,-209,-113,-208,-20,-104,31,-53,104,-38,75,-52],[7965,3863099,-309,-42,-312,17,-104,63,-209,178,-208,83,-208,150,-105,26,-104,92,-104,11,-104,56,-197,69,-220,15,-104,-20,-104,-72,-313,2,-208,43,-104,134,-104,7,-209,-42,-104,-43,-208,-152,-104,-54,-209,-91,-208,-53,-181,-299,-236,-251,-116,-270,-97,-104,-99,-72,-104,-5,-313,44,-208,87,-104,16,-104,78,-105,17,-208,0,-104,68,-208,7,-215,177,-98,50,-104,2,-208,-151,-105,-22,-70,-88,17,-104,-51,-116,-208,-128,-104,-17,-313,4,-729,-99,-104,-48,-208,-51,-313,-165,-104,-111,-256,-206,-169,-209,-200,-158,-313,-85,-104,-67,-363,-419,-366,-378,-208,-113,-209,-45,-208,-139,-208,-213,-424,-570,-410,-391,-111,-130,-375,-521,-139,-143,-275,-482,-31,-208,20,-104,39,-104,153,-209,199,-223,195,-130],[-4955,3856137,-350,-356,-60,-51,-104,-33,-104,-124,51,-104,-8,-104,-43,-50,-312,-303,-174,-64,-243,-394,-208,-132,-209,-94,-44,-109,-60,-53,-104,-29,-203,-127,-103,-104,-10,-104,46,-18],[-7428,3853695,-20,2,-104,-86,-313,-93,-104,-91,-104,-29,-208,-169,-209,-51,-208,-206,-47,-107,-57,-58,-104,-33,-104,-72,-105,-32,-104,-97,-60,-21,-144,-208,-212,-251,-209,-158,-104,-23,-104,41,-118,78,-195,230,-104,72,-104,7,-104,-21,-38,25,-66,74,-32,134,-155,208,-15,73],[-10993,3852874,-205,19,-104,65,-104,6,-270,213,-251,106],[-10573,3852552,0,-160,104,-17,20,73,-12,104,-112,0]]},{"m":20,"l":[[23361,3874609,24,-6,66,-72,2,-104,-28,-104,106,-104,-112,-104,48,-91],[23485,3873998,67,-92,-7,-312,-55,-59,-112,-45,-30,-105,-71,-104,-34,-208,-66,-68,-104,45,-104,22,-313,-90,-312,-144,-313,-58,-21,-20,8,-208,-91,-93,-104,-23,-104,-8,-132,20,-143,104,-173,208,-73,52,-104,19,-104,-49,-209,-8,-104,-137,-433,-85,-88,-46,-20,-58,-84,-100,-104,-84,-121,-24,-192,-85,-312,-23,-208,-82,-130,-19,-79,-51,-320,-261,-96,-104,-209,-259,-208,-211,-208,-303,-350,-373,-275,-179,-417,-321,-368,-229,-465,-429,-105,-136,-104,-229,-52,-352,-100,-209,-51,-208,-91,-104,-257,-208,-74,-43,-208,-72,-104,2,-209,80,-312,83,-417,82,-416,-9,-209,-52,-398,-176,-291,-208,-248,-132,-209,-80,-312,-235,-417,-222,-208,-83,-208,-129,-319,-161,-241,-208,-482,-307,-313,-251,-312,-191,-313,-276,-208,-226,-217,-311,-147,-313,-87,-312,-35,-521,4,-104,33,-105,114,-208,-2,-27],[8457,3863074,-72,-66,-416,-31,-104,-118,-209,-31,-208,5,-104,18,-104,63,-414,159,-174,104,-142,42,-104,56,-104,-9,-312,57,-209,17,-833,10,-313,-24,-140,-45,-172,-97,-313,-139,-346,-389,-383,-271,-208,-48,-104,10,-298,101,-327,78,-209,78,-104,-5,-104,-31,-104,-232,-104,-35,-104,1,-209,-38,-521,-184,-208,-54,-417,-30,-520,-79,-209,-59,-208,-87,-226,-156,-295,-286,-201,-235,-234,-313,-385,-625,-493,-625,-246,-208,-212,-138,-161,-70,-255,-51,-139,-54,-131,-104,-278,-312,-225,-313,-145,-312,-73,-313,-55,-625,-100,-281,-146,-240,-70,-312,-97,-100,-104,-69,-208,-246,-104,-264,-200,-259,-358,-312,-96,-104,-158,-313,-230,-274,-104,-63,-104,-142,-105,-79,-208,-20,-104,-59,-83,-92,-44,-208,-81,-80,-174,-24,-139,-43,-104,2,-104,-31,-313,-250,-208,-65,-48,-30,-160,-145,-313,-195,-104,-108,-122,-73,-137,-208,-97,-104,-165,-104,-417,-370,-104,-61,-104,-32,-104,-4,-417,43,-104,33,-205,182,-212,228,-129,189,-183,165,-104,1,-521,171]]},{"m":30,"l":[[23469,3874948,-17,-208,98,-209,17,-208,44,-104,-44,-104,11,-105,52,-104,5,-208,-23,-104,-162,-209,-65,-183,-21,-233,-34,-104,-153,-273,-104,-113,-104,-78,-209,-85,-104,-13,-416,17,-105,-16,-312,-137,-104,-21,-540,-11,-189,-91,-321,-221,-329,-313,-184,-378,-312,-381,-388,-699,-235,-208,-211,-247,-269,-170,-245,-208,-111,-35,-104,-11,-1041,-43,-209,-37,-312,-100,-317,-191,-412,-355,-209,-426,-104,-126,-208,-161,-193,-78,-224,-50,-208,-8,-521,26,-208,-22,-105,-28,-729,-267,-312,-94,-313,-176,-312,-152,-209,-80,-104,-76,-103,-114,-44,-105,-61,-80,-133,-128,-492,-250,-104,-30,-209,-17,-27,-15,-285,-190,-417,-229,-416,-367,-313,-189,-138,-171,-445,-729,-98,-313,-80,-521,-77,-208,-99,-100,-105,-64,-208,-67,-208,-102,-104,-79,-209,-46,-208,3,-104,31,-104,95,-105,37,-208,34,-417,6,-104,25,-104,-21,-312,13,-313,-23,-521,-110,-625,-213,-312,-151,-313,-63,-625,-208,-208,-12,-104,14,-104,137,-105,33,-104,-130,-104,-29,-417,-59,-208,-53,-208,-70,-313,-144,-521,-205,-312,-82,-313,-33,-104,-32,-312,-157,-313,-196,-208,-198,-521,-766,-307,-557,-272,-312,-150,-128,-464,-289,-263,-208,-209,-209,-210,-263,-104,-78,-208,-87,-105,-75,-104,-163,-74,-167,-213,-625,-184,-312,-372,-417,-554,-833,-269,-366,-626,-572,-104,-107,-312,-409,-208,-206,-105,-65,-208,-26,-104,-55,-313,-225,-104,-116,-729,-376,-417,-254,-208,-174,-312,-327,-105,-78,-208,-103,-417,-337,-104,-57,-208,-51,-417,-2,-104,19,-417,220,-312,75,-313,-16,-156,-38,-156,-65]]},{"m":50,"l":[[24322,3874948,66,-313,44,-520,202,-1355,44,-729,-44,-1354,-199,-1042,-195,-625,-96,-416,-342,-805,-312,-475,-209,-251,-242,-344,-53,-104,42,-105,-25,-104,-112,-208,-339,-465,-312,-364,-209,-196,-104,-58,-208,-22,-104,-61,-417,-337,-521,-365,-521,-331,-833,-426,-417,-286,-416,-192,-313,-19,-312,-141,-224,-70,-506,-111,-416,-114,-1459,-129,-729,-3,-625,33,-521,69,-625,114,-416,131,-417,96,-312,1,-105,-15,-416,-141,-209,-14,-104,-40,-152,-86,-473,-185,-416,-195,-313,-120,-208,-108,-104,-25,-313,-18,-208,-43,-417,3,-417,-123,-520,-44,-313,-64,-428,-119,-1343,-548,-625,-296,-312,-184,-417,-102,-625,-263,-559,-274,-176,-104,-393,-313,-340,-312,-139,-104,-789,-502,-104,-62,-104,-36,-313,-59,-114,-71,-615,-489,-104,-107,-254,-341,-163,-167,-656,-458,-281,-222,-327,-299,-197,-208,-367,-521,-191,-208,-168,-89,-208,-54,-105,-49,-240,-225,-489,-380,-406,-349,-531,-304,-262,-217,-363,-180,-313,-304,-104,-78,-417,-234,-208,-19,-625,-316,-312,-250,-521,-367,-417,-234,-521,-223,-104,-67,-255,-228,-162,-104,-416,-140,-479,-69,-146,-69,-417,-348,-417,-242,-253,-174]]}],"granjas":[{"n":"Piscifactoría de Calpe","r":"diciembre de 2023","d":"No entres entre las balizas: la carta avisa de que las jaulas a veces se ven mal. Puede haber más de 17: la prensa hablaba de unas 35 en agosto de 2026.","j":[[0.03665,38.61505],[0.03909,38.6162],[0.03633,38.61548],[0.03888,38.61556],[0.0387,38.61658],[0.03934,38.61578],[0.03763,38.61548],[0.03588,38.61526],[0.03812,38.61568],[0.03861,38.61591],[0.0372,38.61526],[0.0372,38.6159],[0.0362,38.61482],[0.0377,38.61609],[0.03823,38.61631],[0.03677,38.61567],[0.03547,38.61568]],"c":[[0.031233,38.615883],[0.033467,38.61175],[0.0451,38.615583],[0.042883,38.619733],[0.037033,38.617833]]},{"n":"Piscifactoría de Altea","r":"noviembre de 2023","d":"No entres entre las balizas: la carta avisa de que las jaulas a veces se ven mal.","j":[[-0.03509,38.57043],[-0.03463,38.57007],[-0.03427,38.5704],[-0.03232,38.57138],[-0.03196,38.57169],[-0.03309,38.57133],[-0.03365,38.57162],[-0.0327,38.57165],[-0.03322,38.57196],[-0.03235,38.57204],[-0.03287,38.57232],[-0.03349,38.57102],[-0.03382,38.57072],[-0.03439,38.57101],[-0.03474,38.57073],[-0.03405,38.57133],[-0.03563,38.57073]],"c":[[-0.036733,38.571033],[-0.03315,38.568617],[-0.0282,38.573],[-0.03155,38.575333]]}]};
+const IHM_FIJAS = null;
+// ---- CARTA OFICIAL ---------------------------------------------------------
+// Imágenes del servicio público de cartas del Instituto Hidrográfico de la Marina (IHM).
+// Uso no comercial, citando la fuente y sin cambiar su sentido. No es válida para navegar.
+// Se piden cuando hacen falta; el botón "Guardar" las deja en el móvil para usarlas sin internet.
+const IHM = "https://ideihm.covam.es/encwms?service=WMS&request=GetMap&version=1.3.0&layers=ENC&styles=&crs=CRS:84&format=image/png&width=1024&height=1024&bbox=";
+const CAJA_IHM = "ihm-carta-1", CLAVE_IHM = "ihm-guardada-1", LADO = 768, BORDE = 128;
+const NIVEL = k => 14000 * 2 ** k;                       // puntos de imagen por grado de latitud
+const EDICION = "Ediciones: Altea-Calpe, 2-9-2024; Benissa-Moraira, 19-8-2025; Jávea, 27-8-2025.";
+const trozos = new Map(); let oficial = true, esperaCarta = 0, guardando = "";
+const cuadro = (k, lon, lat) => [Math.floor((lon + 1) * KX * NIVEL(k) / LADO), Math.floor((lat - 38) * NIVEL(k) / LADO)];
+const esquina = (k, i, j) => [i * LADO / NIVEL(k) / KX - 1, j * LADO / NIVEL(k) + 38];
+// Cada imagen se pide con un borde de más, que luego se recorta, para que no queden letras partidas.
+function direccion(k, i, j) {
+  const [lo, la] = esquina(k, i, j), b = BORDE / NIVEL(k), l = LADO / NIVEL(k);
+  return IHM + [lo - b / KX, la - b, lo + (l + b) / KX, la + l + b].map(v => v.toFixed(7)).join(",");
+}
+const hayCaja = () => "caches" in window;
+async function traer(clave) {
+  const u = direccion(...clave.split("_").map(Number));
+  if (typeof IHM_FIJAS === "object" && IHM_FIJAS) { const f = IHM_FIJAS[clave]; if (!f) throw 0; return new Blob([Uint8Array.from(atob(f), x => x.charCodeAt(0))], {type: "image/png"}); }
+  const g = hayCaja() && await caches.open(CAJA_IHM).then(c => c.match(u)).catch(() => null);
+  return g ? g.blob() : (await bajar(u)).blob();
+}
+async function bajar(u) {
+  const r = await fetch(u, {credentials: "omit", referrerPolicy: "no-referrer", signal: AbortSignal.timeout(30000)});
+  if (!r.ok || !(r.headers.get("Content-Type") || "").startsWith("image/png")) throw new Error("sin imagen");
+  return r;
+}
+async function cargar(clave) {
+  const e = trozos.get(clave); if (e && (e.img || e.va || Date.now() - e.mal < 15000)) return;
+  const n = {va: true, mal: 0, img: null}; trozos.set(clave, n);
+  try { n.img = await createImageBitmap(await traer(clave), BORDE - 1, BORDE - 1, LADO + 2, LADO + 2); } catch { n.mal = Date.now(); }
+  n.va = false;
+  const viejas = [...trozos].filter(([, x]) => x.img); for (let i = 0; i < viejas.length - 40; i++) { viejas[i][1].img.close(); trozos.delete(viejas[i][0]); }
+  pedirMapa();
+}
+const nivelDe = z => Math.max(-3, Math.min(4, Math.round(Math.log2(z * 1.4 / 14000))));
+// Dibuja la carta. Devuelve true si tapa toda la pantalla y ya trae sus luces.
+function pintarOficial(c, X, Y, w, h, noche) {
+  if (!oficial) return false;
+  const k = nivelDe(vista.z), W = x => vista.x + (x - w / 2) / KX / vista.z, A = y => vista.y - (y - h / 2) / vista.z, faltan = []; let entera = true, algo = false;
+  for (let q = Math.max(-3, k - 3); q <= k; q++) {
+    const [i0, j0] = cuadro(q, W(0), A(h)), [i1, j1] = cuadro(q, W(w), A(0));
+    for (let i = i0; i <= i1; i++) for (let j = j0; j <= j1; j++) {
+      const clave = `${q}_${i}_${j}`, e = trozos.get(clave);
+      if (e?.img) {
+        trozos.delete(clave); trozos.set(clave, e); algo = true;               // la más reciente, al final
+        const [lo, la] = esquina(q, i, j), p = vista.z / NIVEL(q), l = LADO * p; c.drawImage(e.img, X(lo) - p, Y(la) - l - p, l + 2 * p, l + 2 * p);
+      } else if (q === k) {
+        entera = false;
+        // Si falta el detalle (sin internet), se busca la imagen que cubre el mismo sitio con menos detalle.
+        for (let [n, a, b] = [q, i, j]; n >= -3; n--, a >>= 1, b >>= 1) { const s = `${n}_${a}_${b}`; faltan.push(s); if (!trozos.get(s)?.mal) break; }
+      }
+    }
+  }
+  if (algo && noche) { c.fillStyle = "rgba(0,0,0,.58)"; c.fillRect(0, 0, w, h); }
+  clearTimeout(esperaCarta); if (faltan.length) esperaCarta = setTimeout(() => new Set(faltan).forEach(cargar), 180);
+  vista.hayCarta = algo;
+  return entera && k >= 0;
+}
+// Imágenes de la zona de siempre: de Altea a Les Bassetes. Más detalle en puertos y piscifactorías.
+function zonaGuardada() {
+  const s = new Set(), pon = (k, a, b, c, d) => { const [i0, j0] = cuadro(k, a, b), [i1, j1] = cuadro(k, c, d); for (let i = i0; i <= i1; i++) for (let j = j0; j <= j1; j++) s.add(`${k}_${i}_${j}`); };
+  for (const k of [-3, -2, -1, 0, 1]) pon(k, -.06, 38.562, .1, 38.668);
+  for (const k of [-3, -2]) pon(k, -.07, 38.53, .25, 38.83);    // de lejos, hasta San Antonio
+  const p = [...BOCANAS.filter(b => b.lon < .1).map(b => [b.lon, b.lat, 1]), ...CARTA.granjas.flatMap(g => g.c.map(q => [...q, 0]))];
+  for (const [lo, la, puerto] of p) { pon(2, lo - .003, la - .0025, lo + .003, la + .0025); if (puerto) pon(3, lo - .0015, la - .0012, lo + .0015, la + .0012); }
+  return [...s].filter(t => { const [k, i, j] = t.split("_").map(Number); if (k < 1) return true;    // fuera las que son solo tierra
+    const [lo, la] = esquina(k, i, j), l = LADO / NIVEL(k); for (let a = 0; a <= 6; a++) for (let b = 0; b <= 6; b++) if (!enTierra(lo + a * l / 6 / KX, la + b * l / 6)) return true; return false; });
+}
+const guardada = () => { try { return JSON.parse(memoria.leer(CLAVE_IHM)); } catch { return null; } };
+const fechaCorta = f => new Date(f).toLocaleDateString("es-ES");
+async function guardarZona() {
+  if (guardando) return;
+  if (typeof IHM_FIJAS === "object" && IHM_FIJAS) { guardando = ""; return fichaOficial("En esta vista previa no se guarda nada: hazlo en tu página."); }
+  if (!hayCaja()) return fichaOficial("Este navegador no deja guardar imágenes.");
+  const lista = zonaGuardada().map(t => direccion(...t.split("_").map(Number))), cola = [...lista]; let bien = 0, mal = 0;
+  guardando = "0"; fichaOficial();
+  try {
+    const caja = await caches.open(CAJA_IHM); try { await navigator.storage?.persist?.(); } catch {}
+    const obrero = async () => { for (let u; (u = cola.shift());) {
+      let ok = false; for (let v = 0; v < 3 && !ok; v++) try { await caja.put(u, await bajar(u)); ok = true; } catch (e) { if (e?.name === "QuotaExceededError") { cola.length = 0; break; } await espera(1000 * (v + 1)); }
+      ok ? bien++ : mal++; if (mal > 5) cola.length = 0; guardando = `${bien} de ${lista.length}`; if ($("oEstado")) $("oEstado").textContent = `Guardando: ${guardando}. No cierres la página.`;
+    } };
+    await Promise.all([obrero(), obrero(), obrero()]);
+    if (bien === lista.length) {
+      const vale = new Set(lista); for (const r of await caja.keys()) if (!vale.has(r.url)) await caja.delete(r);
+      memoria.poner(CLAVE_IHM, JSON.stringify({f: Date.now(), n: bien}));
+    }
+  } catch {}
+  guardando = ""; trozos.clear(); pedirMapa();
+  if ($("oEstado")) fichaOficial(bien === lista.length ? "Guardada. Ya la tienes sin internet." : `Se han guardado ${bien} de ${lista.length} imágenes. Comprueba internet y pulsa otra vez.`);
+}
+function fichaOficial(aviso = "") {
+  const g = guardada(), vieja = g && Date.now() - g.f > 180 * 864e5;
+  abrirFicha(`<h3>Carta oficial</h3><p class="ro"><b>No es válida, bajo ningún concepto, para la navegación.</b></p>
+  <p id="oEstado">${guardando ? `Guardando: ${guardando}. No cierres la página.` : aviso || (g ? `En este móvil, descargada el ${fechaCorta(g.f)}.${vieja ? " Tiene más de seis meses: actualízala." : ""}` : "Sin guardar: ahora solo se ve con internet.")}</p>
+  <p class="dos"><button id="oVer">${oficial ? "Quitar la carta" : "Ver la carta"}</button><button id="oGuardar">${g ? "Actualizar" : "Guardar para usarla sin internet"}</button></p>
+  <p>Se guarda de Altea a Les Bassetes, con más detalle en los puertos y las piscifactorías. Son unas 70 imágenes, unos 4 MB.</p>
+  <small>© Instituto Hidrográfico de la Marina. ${EDICION} Uso no comercial. El IHM no participa en esta página ni la respalda.</small>`);
+  $("oVer").onclick = () => { oficial = !oficial; memoria.poner("ihm-ver", oficial ? "si" : "no"); $("ficha").hidden = true; pintarMapa(); };
+  $("oGuardar").onclick = guardarZona; $("oGuardar").disabled = !!guardando;
+}
+
+// ---- MIS MARCAS ------------------------------------------------------------
+// Boyas y peligros que escribe quien navega. Se guardan solo en este móvil: nunca salen de él
+// salvo que se copien a mano.
+const CLAVE_MARCAS = "barco-marcas-1";
+const TIPOS = {amarilla: "Baliza amarilla", roja: "Baliza roja", verde: "Baliza verde", naufragio: "Naufragio", roca: "Roca o bajo", otra: "Otra"};
+let MARCAS = [];
+const limpio = x => String(x).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
+const valida = m => m && typeof m.n === "string" && TIPOS[m.t] && Math.abs(m.lat) <= 90 && Math.abs(m.lon) <= 180;
+function leerMarcas() { try { const m = JSON.parse(memoria.leer(CLAVE_MARCAS)); MARCAS = Array.isArray(m) ? m.filter(valida) : []; } catch { MARCAS = []; } }
+// Devuelve false si el móvil no ha podido guardarlas.
+function guardarMarcas() {
+  const x = JSON.stringify(MARCAS); memoria.poner(CLAVE_MARCAS, x);
+  try { navigator.storage?.persist?.().catch(() => {}); } catch {}
+  return memoria.leer(CLAVE_MARCAS) === x;
+}
+// 38,61507 -> 38º 36,904' N
+function gradosMinutos(v, mas, menos) {
+  const m = Math.round(Math.abs(v) * 60000), g = Math.floor(m / 60000);
+  return `${g}º ${((m - g * 60000) / 1000).toFixed(3).padStart(6, "0").replace(".", ",")}' ${v < 0 ? menos : mas}`;
+}
+const posicion = m => `${gradosMinutos(m.lat, "N", "S")}  ${gradosMinutos(m.lon, "E", "W")}`;
+// Grados y minutos escritos por separado. null si no es una posición posible.
+function aGrados(g, m, letra, tope) {
+  const n = x => /^\d+([.,]\d+)?$/.test(String(x).trim()) ? +String(x).trim().replace(",", ".") : NaN, a = n(g), b = n(m);
+  if (!Number.isInteger(a) || !(b < 60) || !letra) return null;
+  const v = a + b / 60; return v > tope ? null : +(/[SWO]/.test(letra) ? -v : v).toFixed(7);
+}
+// Lee una línea copiada de aquí o de otra aplicación. Hacen falta las letras N/S y E/W (u O),
+// detrás (38º 36,900' N) o delante (N38° 36' 54.00'').
+function leerLinea(l) {
+  const primero = l.match(/(?:^|[^A-Za-zÀ-ÿ])([NSEWO]?)\s*\d+(?:[.,]\d+)?\s*[º°]/);
+  if (primero && primero[1]) l = l.replace(/([NSEWO])(\s*\d+(?:[.,]\d+)?\s*[º°][^NSEWOnseº°;]*)/g, "$2$1 ");
+  const n = "(\\d+(?:[.,]\\d+)?)", una = (letras, tope) => {
+    const r = l.match(new RegExp(`${n}\\s*[º°]\\s*(?:${n}\\s*['′’]?\\s*(?:${n}\\s*(?:["″”]|'')\\s*)?)?([${letras}])(?![a-zñ])`, "i")); if (!r) return null;
+    const f = x => x === undefined ? 0 : +x.replace(",", "."), h = r[4].toUpperCase(); if (f(r[2]) >= 60 || f(r[3]) >= 60) return null;
+    const v = f(r[1]) + f(r[2]) / 60 + f(r[3]) / 3600; return v > tope ? null : {i: r.index, v: +(/[SWO]/.test(h) ? -v : v).toFixed(7)};
+  };
+  const a = una("NS", 90), b = una("EWO", 180); if (!a || !b) return null;
+  const antes = l.slice(0, Math.min(a.i, b.i)).split(";").map(x => x.trim()).filter(Boolean);
+  const t = Object.keys(TIPOS).find(k => antes.some(x => x.toLowerCase() === TIPOS[k].toLowerCase())) || "amarilla";
+  return {n: (antes[0] || "").slice(0, 30), t, lat: a.v, lon: b.v};
+}
+// Tres o más balizas amarillas con el mismo nombre y un número al final ("Piscifactoría 1", "Piscifactoría 2"...)
+// son una zona: se unen por fuera, sin importar el orden.
+function zonas() {
+  const g = new Map();
+  for (const m of MARCAS) { const r = m.t === "amarilla" && m.n.match(/^(.*\S)\s+\d+$/); if (r && r[1] !== TIPOS.amarilla) g.set(r[1], [...(g.get(r[1]) || []), [m.lon, m.lat]]); }
+  return [...g].filter(([, p]) => p.length > 2).map(([n, p]) => ({n, c: cerco(p)})).filter(z => z.c.length > 2);
+}
+function cerco(p) {
+  const o = [...p].sort((a, b) => a[0] - b[0] || a[1] - b[1]), lado = q => {
+    const h = []; for (const x of q) { while (h.length > 1) { const [a, b] = h.slice(-2); if ((b[0] - a[0]) * (x[1] - a[1]) - (b[1] - a[1]) * (x[0] - a[0]) > 0) break; h.pop(); } h.push(x); } return h.slice(0, -1); };
+  return [...lado(o), ...lado(o.reverse())];
+}
+const enTierra = (lon, lat) => TIERRA.some(r => { let d = false; for (let i = 0, k = r.length - 1; i < r.length; k = i++) if ((r[i][1] > lat) !== (r[k][1] > lat) && lon < (r[k][0] - r[i][0]) * (lat - r[i][1]) / (r[k][1] - r[i][1]) + r[i][0]) d = !d; return d; });
+function pegaDe(m) {
+  const d = demora(38.636, .07, m).m;
+  return d > 40 ? `está a ${nf(d, 0)} millas de Calpe` : enTierra(m.lon, m.lat) ? "cae en tierra" : "";
+}
+const repetida = m => MARCAS.some(x => x.t === m.t && demora(x.lat, x.lon, m).m < .003);
+function abrirMarcas() { $("marcas").hidden = false; $("mAviso").textContent = ""; pintarMarcas(); }
+function pintarMarcas() {
+  $("mLista").replaceChildren(...MARCAS.map(m => {
+    const li = document.createElement("li"), d = document.createElement("div"), b = document.createElement("button"), s = document.createElement("small");
+    d.textContent = m.n; s.textContent = `${TIPOS[m.t]} · ${posicion(m)}`; d.append(s); b.textContent = "Borrar"; let seguro = 0;
+    b.onclick = () => {
+      if (Date.now() - seguro > 4000) { seguro = Date.now(); b.textContent = "¿Seguro?"; setTimeout(() => { b.textContent = "Borrar"; }, 4000); return; }
+      MARCAS = MARCAS.filter(x => x !== m); decir(guardarMarcas() ? `Borrada: ${m.n}` : "No se ha podido guardar el cambio en este móvil."); pintarMarcas();
+    };
+    li.append(d, b); return li;
+  }));
+  $("mCuantas").textContent = MARCAS.length ? `Guardadas en este móvil: ${MARCAS.length}` : "Todavía no hay ninguna.";
+  $("mCopiar").hidden = !MARCAS.length;
+}
+function decir(x) { $("mAviso").textContent = x; }
+let porConfirmar = "";
+function anadirMarca() {
+  const lat = aGrados($("mLaG").value, $("mLaM").value, "N", 90), lon = aGrados($("mLoG").value, $("mLoM").value, $("mLoH").value, 180);
+  if (lat === null) return decir("Revisa la latitud: grados enteros y minutos de 0 a 59,999.");
+  if (lon === null) return decir($("mLoH").value ? "Revisa la longitud: grados enteros y minutos de 0 a 59,999." : "Elige E (este) u O (oeste).");
+  const t = $("mTipo").value, m = {n: $("mNombre").value.trim().slice(0, 30) || `${TIPOS[t]} ${MARCAS.filter(x => x.t === t).length + 1}`, t, lat, lon, f: Date.now()};
+  if (repetida(m)) return decir("Ya hay una marca igual en ese sitio.");
+  const pega = pegaDe(m), clave = `${lat},${lon}`;
+  if (pega && porConfirmar !== clave) { porConfirmar = clave; return decir(`Ojo: esa posición ${pega}. Revisa los números y la E u O. Si es correcta, pulsa otra vez.`); }
+  porConfirmar = ""; MARCAS.push(m);
+  if (!guardarMarcas()) { MARCAS.pop(); return decir("Este móvil no ha dejado guardar la marca."); }
+  decir(`Guardada: ${m.n}`); $("mNombre").value = $("mLaM").value = $("mLoM").value = ""; pintarMarcas();
+}
+function pegarMarcas() {
+  const lineas = $("mTexto").value.split(/\r?\n/).filter(l => l.trim()), mal = [], ojo = []; let bien = 0, ya = 0; const antes = [...MARCAS];
+  for (const l of lineas) {
+    const m = leerLinea(l); if (!m) { mal.push(l); continue; }
+    if (repetida(m)) { ya++; continue; }
+    m.n ||= `${TIPOS[m.t]} ${MARCAS.filter(x => x.t === m.t).length + 1}`; m.f = Date.now(); MARCAS.push(m); bien++; const p = pegaDe(m); if (p) ojo.push(`${m.n} ${p}`);
+  }
+  if (bien && !guardarMarcas()) { MARCAS = antes; return decir("Este móvil no ha dejado guardar las marcas."); }
+  $("mTexto").value = mal.join("\n");
+  decir([`Añadidas: ${bien}.`, ya ? `Repetidas: ${ya}.` : "", mal.length ? `Sin entender: ${mal.length}; siguen en el cuadro. Faltan los grados o las letras N y E (u O).` : "", ojo.length ? `Revisa: ${ojo.join("; ")}.` : ""].filter(Boolean).join(" ")); pintarMarcas();
+}
+const textoMarcas = () => MARCAS.map(m => `${m.n.replace(/;/g, ",")}; ${TIPOS[m.t]}; ${posicion(m)}`).join("\n");
+function montarMarcas() {
+  leerMarcas();
+  $("mTipo").innerHTML = Object.entries(TIPOS).map(([k, n]) => `<option value="${k}">${n}</option>`).join("");
+  $("mAnadir").onclick = anadirMarca; $("mPegar").onclick = pegarMarcas;
+  $("mBarco").onclick = () => {
+    const t = Date.now(), la = sim ? null : dato(barco, "lat", t), lo = sim ? null : dato(barco, "lon", t);
+    if (la === null || lo === null) return decir("Ahora no hay posición real del GPS.");
+    const pon = (v, g, m) => { const x = gradosMinutos(v, "", "").split(/[º']/); $(g).value = x[0]; $(m).value = x[1].trim(); };
+    pon(la, "mLaG", "mLaM"); pon(lo, "mLoG", "mLoM"); $("mLoH").value = lo < 0 ? "O" : "E"; decir("Posición del barco puesta. Falta pulsar \"Guardar la marca\".");
+  };
+  $("mCopiar").onclick = async () => {
+    try { await navigator.clipboard.writeText(textoMarcas()); decir("Copiadas. Pégalas en un mensaje y, en el otro móvil, en el cuadro de abajo."); }
+    catch { $("mTexto").value = textoMarcas(); $("mTexto").select(); decir("Están en el cuadro de abajo: cópialas de ahí."); }
+  };
+  $("mCerrar").onclick = () => { $("marcas").hidden = true; pintar(); };
+}
+
+// ---- HOJA DE SEÑALES Y FAROS -----------------------------------------------
+// Señales: OpenSeaMap / © colaboradores de OpenStreetMap (ODbL). Líneas de fondo: EMODnet
+// Bathymetry, cuadrícula de unos 100 m: orientativas.
+const LUZ = {blanca: "#ffd400", roja: "#e00000", verde: "#00a020", amarilla: "#ff9d00"};
+const FAROS = CARTA.senales.filter(s => s.t === "faro");
+// Dirección y distancia en línea recta desde el barco: grados desde el norte y millas.
+function demora(lat, lon, s) {
+  const dy = (s.lat - lat) * 60, dx = (s.lon - lon) * 60 * Math.cos((s.lat + lat) / 2 * RAD);
+  return {g: a360(Math.atan2(dx, dy) / RAD), m: Math.hypot(dx, dy)};
+}
+// ¿Hay tierra entre el barco y el faro? Suma las millas de costa que cruza la línea recta,
+// sin contar las últimas 0,3, porque el propio faro está en tierra. No mira la altura.
+function tierraEnMedio(lat, lon, s) {
+  const dx = s.lon - lon, dy = s.lat - lat, total = demora(lat, lon, s).m, cortes = [];
+  for (const r of TIERRA) for (let i = 0, j = r.length - 1; i < r.length; j = i++) {
+    const ax = r[j][0] - lon, ay = r[j][1] - lat, bx = r[i][0] - lon, by = r[i][1] - lat;
+    const p = dx * ay - dy * ax, q = dx * by - dy * bx;
+    if ((p > 0) === (q > 0)) continue;
+    const k = p / (p - q), x = ax + (bx - ax) * k, y = ay + (by - ay) * k, u = (x * dx + y * dy) / (dx * dx + dy * dy);
+    if (u > 0 && u < 1) cortes.push(u * total);
+  }
+  cortes.sort((a, b) => a - b); if (cortes.length % 2) cortes.push(total);
+  let suma = 0; const fin = total - .3;
+  for (let i = 0; i < cortes.length; i += 2) suma += Math.max(0, Math.min(fin, cortes[i + 1]) - Math.min(fin, cortes[i]));
+  return suma > .05;
+}
+// Bocana de cada puerto: el punto medio entre su luz verde y su luz roja.
+const BOCANAS = [...new Set(CARTA.senales.map(s => s.p).filter(Boolean))].map(p => {
+  const l = CARTA.senales.filter(s => s.p === p), v = l.find(s => s.c === "verde"), r = l.find(s => s.c === "roja");
+  const corto = s => (s.l || "sin dato").replace(/ destellos? cada /, " en ").replace(/,.*/, "");
+  return {n: p, lat: (v.lat + r.lat) / 2, lon: (v.lon + r.lon) / 2, l: v.l || r.l ? `Verde ${corto(v)} · Roja ${corto(r)}${v.d || r.d ? " ¿?" : ""}` : "Destellos sin dato"};
+});
+// Piscifactoría: el punto de sus jaulas más cercano al barco. "dentro" si el barco está entre ellas.
+function cercaDeGranja(lat, lon, f) {
+  let mejor = null, dentro = false; const k = Math.cos(lat * RAD);
+  for (let i = 0, j = f.c.length - 1; i < f.c.length; j = i++) {
+    const ax = (f.c[j][0] - lon) * k, ay = f.c[j][1] - lat, bx = (f.c[i][0] - lon) * k, by = f.c[i][1] - lat, dx = bx - ax, dy = by - ay;
+    if ((ay > 0) !== (by > 0) && ax - ay * dx / dy > 0) dentro = !dentro;
+    const u = Math.max(0, Math.min(1, -(ax * dx + ay * dy) / (dx * dx + dy * dy))), x = ax + u * dx, y = ay + u * dy, d = Math.hypot(x, y);
+    if (!mejor || d < mejor.d) mejor = {d, lon: lon + x / k, lat: lat + y};
+  }
+  return {n: f.n.replace("Piscifactoría de", "Granja de"), lat: mejor.lat, lon: mejor.lon, dentro, granja: true, l: "Hasta la línea de balizas"};
+}
+const DUDAS = `<p>Las luces y boyas son las de la carta oficial del Instituto Hidrográfico de la Marina, consultada el ${CARTA.fecha}. <b class="ro">No es válida para la navegación.</b></p><ul>
+  <li><b>L'Olla de Altea:</b> la carta oficial da la luz verde por apagada temporalmente. La roja no la trae: es de OpenSeaMap.</li>
+  <li><b>Les Bassetes:</b> la carta oficial solo trae la luz roja. La verde es de OpenSeaMap.</li>
+  <li><b>Boyas:</b> pueden moverse o faltar. La carta de Altea y Calpe es de septiembre de 2024.</li>
+  <li><b>Jaulas:</b> dibujadas en 2023; puede haber más.</li></ul>`;
+function abrirFicha(html) { $("ficha").innerHTML = `<button id="cierra" aria-label="Cerrar">×</button>${html}`; $("ficha").hidden = false; $("cierra").onclick = () => { $("ficha").hidden = true; }; }
+function rumboA(s) {
+  const lat = dato(barco, "lat", Date.now()), lon = dato(barco, "lon", Date.now()); if (lat === null || lon === null) return "";
+  const q = demora(lat, lon, s); return `<p>Desde el barco: <b>${gr(q.g)}</b>, a <b>${nf(q.m, 1)} millas</b></p>`;
+}
+function lejosDe(f) {
+  const lat = dato(barco, "lat", Date.now()), lon = dato(barco, "lon", Date.now()); return lat === null || lon === null ? "" : rumboA(cercaDeGranja(lat, lon, f));
+}
+function tocar(x, y) {
+  const X = lo => lienzo.clientWidth / 2 + (lo - vista.x) * KX * vista.z, Y = la => lienzo.clientHeight / 2 - (la - vista.y) * vista.z;
+  const s = CARTA.senales.map(s => ({s, d: Math.hypot(X(s.lon) - x, Y(s.lat) - y)})).sort((a, b) => a.d - b.d)[0];
+  const f = CARTA.granjas.find(f => { const a = f.c.map(p => X(p[0])), b = f.c.map(p => Y(p[1])); return x > Math.min(...a) - 12 && x < Math.max(...a) + 12 && y > Math.min(...b) - 12 && y < Math.max(...b) + 12; });
+  const m = MARCAS.map(s => ({s, d: Math.hypot(X(s.lon) - x, Y(s.lat) - y)})).sort((a, b) => a.d - b.d)[0];
+  if (m && m.d < 26 && m.d <= s.d) {
+    abrirFicha(`<h3>${limpio(m.s.n)}</h3><p>${TIPOS[m.s.t]}</p><p>${posicion(m.s)}</p>${rumboA(m.s)}<small>Marca tuya${m.s.f ? `, guardada el ${new Date(m.s.f).toLocaleDateString("es-ES")}` : ""}. Solo está en este móvil.</small>`);
+  } else if (s.d < 26) {
+    const q = s.s;
+    abrirFicha(`<h3>${q.n}</h3><p>${q.t === "boya" ? "Boya amarilla" : `Luz ${q.c || "de color sin dato"}`}${q.l ? `: <b>${q.l}</b>` : ""}${q.a ? ` · se ve a ${q.a} millas` : ""}</p>${rumboA(q)}${q.d ? `<p class="ro">${q.d}</p>` : ""}<small>${q.o ? `© Instituto Hidrográfico de la Marina, carta de ${q.r}. No válida para la navegación.` : `OpenSeaMap, revisado en ${q.r}.${q.f ? ` Características de ${q.f}.` : ""}`}</small>`);
+  } else if (f) {
+    abrirFicha(`<h3>${f.n}</h3><p>${f.j.length} jaulas dibujadas</p>${lejosDe(f)}<p class="ro">${f.d}</p><small>Balizas: © Instituto Hidrográfico de la Marina, carta de septiembre de 2024. No válida para la navegación. Jaulas: OpenStreetMap, ${f.r}.</small>`);
+  } else $("ficha").hidden = true;
+}
+function verFaros() {
+  const la = FAROS.map(s => s.lat), lo = FAROS.map(s => s.lon), w = lienzo.clientWidth, h = lienzo.clientHeight;
+  vista.seguir = false; vista.x = (Math.min(...lo) + Math.max(...lo)) / 2; vista.y = (Math.min(...la) + Math.max(...la)) / 2;
+  vista.z = .62 * Math.min(w / (Math.max(...lo) - Math.min(...lo)) / KX, h / (Math.max(...la) - Math.min(...la)));
+}
+function botonesCarta() {
+  $("veFaros").onclick = () => { vista.lista = "faros"; verFaros(); pintarMapa(); };
+  $("vePuertos").onclick = () => { vista.lista = "puertos"; pintarMapa(); };
+  $("veMarcas").onclick = () => { vista.lista = "marcas"; pintarMapa(); if (!MARCAS.length) abrirMarcas(); };
+  $("oficial").onclick = () => fichaOficial();
+  $("ley").onclick = () => vista.lista === "marcas" ? abrirMarcas() : abrirFicha(`<h3>Qué falta o no está confirmado</h3>${DUDAS}`);
+}
+function simbolo(c, s, x, y, col) {
+  const luz = s.c && (LUZ[s.c] || LUZ.blanca), g = s.t === "faro" ? 1.5 : 1;
+  c.save(); c.translate(x, y); c.lineWidth = 1.5; c.strokeStyle = col("tinta"); c.lineJoin = "round";
+  if (luz) { c.save(); c.rotate(135 * RAD); c.beginPath(); c.moveTo(0, -3); c.quadraticCurveTo(6 * g, -13 * g, 0, -19 * g); c.quadraticCurveTo(-6 * g, -13 * g, 0, -3); c.fillStyle = luz; c.fill(); c.lineWidth = 1; c.stroke(); c.restore(); }
+  c.beginPath(); c.fillStyle = col("tinta");
+  if (s.t === "faro") { for (let i = 0; i < 10; i++) { const r = i % 2 ? 3.6 : 9, a = i * 36 * RAD; c.lineTo(r * Math.sin(a), -r * Math.cos(a)); } c.closePath(); c.fill(); }
+  else if (s.t === "roca") { c.lineWidth = 2; for (const a of [0, 60, 120]) { c.moveTo(-6 * Math.cos(a * RAD), -6 * Math.sin(a * RAD)); c.lineTo(6 * Math.cos(a * RAD), 6 * Math.sin(a * RAD)); } c.stroke(); }
+  else if (s.t === "boya") { c.moveTo(-6, 4); c.lineTo(-4, -8); c.lineTo(4, -8); c.lineTo(6, 4); c.closePath(); c.fillStyle = s.b || "#ffcc00"; c.fill(); c.stroke(); }
+  else { c.arc(0, 0, 3.5, 0, 7); c.fill(); }
+  if (s.d) { c.font = "800 13px system-ui,sans-serif"; c.textAlign = "center"; c.lineWidth = 3; c.strokeStyle = col("fondo"); c.fillStyle = col("rojo"); c.strokeText("?", -9, 4); c.fillText("?", -9, 4); }
+  c.restore();
+}
+function simboloMarca(c, m, x, y, col) {
+  const b = {amarilla: "#ffcc00", roja: LUZ.roja, verde: LUZ.verde}[m.t];
+  if (b) simbolo(c, {t: "boya", b}, x, y, col);
+  else if (m.t === "roca") simbolo(c, {t: "roca"}, x, y, col);
+  c.save(); c.translate(x, y); c.lineWidth = 2; c.strokeStyle = col("tinta"); c.beginPath();
+  if (m.t === "amarilla") { c.moveTo(-3, -16); c.lineTo(3, -10); c.moveTo(3, -16); c.lineTo(-3, -10); }
+  if (m.t === "naufragio") { c.ellipse(0, 0, 11, 7, 0, 0, 7); c.moveTo(-8, 0); c.lineTo(8, 0); for (const k of [-4, 0, 4]) { c.moveTo(k, -4); c.lineTo(k, 4); } }
+  if (m.t === "otra") { c.moveTo(0, -8); c.lineTo(8, 0); c.lineTo(0, 8); c.lineTo(-8, 0); c.closePath(); c.fillStyle = col("violeta"); c.fill(); }
+  c.stroke(); c.restore();
+}
+function pintarCarta(c, X, Y, w, h, col, lat, lon, t) {
+  const cajas = [], letrero = (n, x, y, tam = 13, color = "tinta") => {
+    c.font = `600 ${tam}px system-ui,sans-serif`; const m = c.measureText(n).width / 2 + 3, q = [x - m, y - tam, x + m, y + 3];
+    if (q[0] < 0 || q[2] > w || q[1] < 0 || q[3] > h - 60 || cajas.some(r => q[0] < r[2] && q[2] > r[0] && q[1] < r[3] && q[3] > r[1])) return;
+    cajas.push(q); c.textAlign = "center"; c.lineWidth = 4; c.strokeStyle = col("fondo"); c.strokeText(n, x, y); c.fillStyle = col(color); c.fillText(n, x, y);
+  };
+  const cubre = pintarOficial(c, X, Y, w, h, document.documentElement.dataset.modo === "noche"), conCarta = oficial && vista.hayCarta;
+  // Recorrido, con los mismos cortes que en el mapa
+  c.beginPath(); for (let i = 1; i < barco.ruta.length; i++) { const p = barco.ruta[i - 1], q = barco.ruta[i]; if (!corte(p, q)) { c.moveTo(X(p[1]), Y(p[0])); c.lineTo(X(q[1]), Y(q[0])); } }
+  c.strokeStyle = col("fondo"); c.lineWidth = 5; c.stroke(); c.strokeStyle = col("tinta"); c.lineWidth = 2.2; c.stroke();
+  if (!conCarta) for (const f of CARTA.fondos) {
+    c.beginPath(); for (const o of f.l) abrir(o).forEach((p, i) => i ? c.lineTo(X(p[0]), Y(p[1])) : c.moveTo(X(p[0]), Y(p[1])));
+    c.strokeStyle = col("azul"); c.globalAlpha = .55; c.lineWidth = f.m <= 10 ? 2 : 1.2; c.stroke(); c.globalAlpha = 1;
+  }
+  if (!cubre) for (const f of CARTA.granjas) {
+    c.beginPath(); for (const p of f.c) c.lineTo(X(p[0]), Y(p[1])); c.closePath();
+    c.fillStyle = "#ffcc00"; c.globalAlpha = .35; c.fill(); c.globalAlpha = 1; c.lineJoin = "round"; c.lineWidth = 2.5; c.strokeStyle = col("rojo"); c.setLineDash([6, 4]); c.stroke(); c.setLineDash([]);
+    if (vista.z > 12000) for (const p of f.j) { c.beginPath(); c.arc(X(p[0]), Y(p[1]), Math.max(2, vista.z * 13 / 111320), 0, 7); c.lineWidth = 1.5; c.strokeStyle = col("tinta"); c.stroke(); }
+  }
+  const misZonas = zonas();
+  for (const z of misZonas) { c.beginPath(); for (const p of z.c) c.lineTo(X(p[0]), Y(p[1])); c.closePath(); c.fillStyle = "#ffcc00"; c.globalAlpha = .22; c.fill(); c.globalAlpha = 1; c.lineWidth = 2.5; c.strokeStyle = col("violeta"); c.setLineDash([9, 5]); c.stroke(); c.setLineDash([]); }
+  // Si las balizas de una zona tuya encierran unas jaulas, manda tu zona.
+  const encierra = (z, f) => cercaDeGranja(f.j[0][1], f.j[0][0], z).dentro;
+  const criaderos = lat === null ? [] : [...misZonas.map(z => ({...cercaDeGranja(lat, lon, z), n: limpio(z.n), l: "Hasta la línea de tus balizas"})), ...CARTA.granjas.filter(f => !misZonas.some(z => encierra(z, f))).map(f => cercaDeGranja(lat, lon, f))];
+  const puertos = vista.lista === "puertos", mias = vista.lista === "marcas", lista = lat === null ? [] : mias ? MARCAS.map(m => ({...m, n: limpio(m.n), l: TIPOS[m.t]})) : puertos ? [...BOCANAS, ...criaderos] : FAROS;
+  const cerca = lista.map(s => ({s, ...demora(lat, lon, s)})).sort((a, b) => a.m - b.m).slice(0, 3).map(q => ({...q, tapa: tierraEnMedio(lat, lon, q.s)}));
+  c.setLineDash([7, 6]); c.lineWidth = 2; c.strokeStyle = col("violeta");
+  for (const {s, tapa} of cerca) { c.globalAlpha = tapa ? .35 : 1; c.beginPath(); c.moveTo(X(lon), Y(lat)); c.lineTo(X(s.lon), Y(s.lat)); c.stroke(); }
+  c.setLineDash([]); c.globalAlpha = 1;
+  const dentro = CARTA.senales.filter(s => (s.t !== "boya" || vista.z > 12000) && X(s.lon) > -20 && X(s.lon) < w + 20 && Y(s.lat) > -20 && Y(s.lat) < h + 20);
+  if (!cubre) for (const s of dentro) { const x = X(s.lon), y = Y(s.lat); simbolo(c, s, x, y, col); cajas.push([x - 7, y - 7, x + 7, y + 7]); }
+  if (lat !== null) { const r = dato(barco, "brujula", t) ?? dato(barco, "cog", t) ?? 0; pintarBarco(c, X(lon), Y(lat), r, col); cajas.push([X(lon) - 16, Y(lat) - 16, X(lon) + 16, Y(lat) + 16]); }
+  if (!cubre) for (const s of dentro) if (s.t === "faro") letrero(s.n, X(s.lon), Y(s.lat) - 13);
+  if (!cubre) for (const f of CARTA.granjas) letrero("Piscifactoría", X(f.c.reduce((a, p) => a + p[0], 0) / f.c.length), Math.max(...f.c.map(p => Y(p[1]))) + 17, 13, "rojo");
+  if (!cubre && vista.z > 60000) for (const s of dentro) if (s.t !== "faro" && s.n) letrero(s.n, X(s.lon), Y(s.lat) + 20, 12);
+  if (!conCarta) for (const [lo, la, n] of LUGARES) letrero(n, X(lo), Y(la) - 8, 12, "suave");
+  if (!conCarta && vista.z > 6000) for (const f of CARTA.fondos) {
+    let ux = -999, uy = -999;                             // un número cada tanto a lo largo de la línea
+    for (const o of f.l) for (const p of abrir(o)) { const x = X(p[0]), y = Y(p[1]); if (x > 25 && x < w - 25 && y > 20 && y < h - 80 && Math.hypot(x - ux, y - uy) > 170) { letrero(f.m + " m", x, y + 4, 12, "azul"); ux = x; uy = y; } }
+  }
+  for (const m of MARCAS) { const x = X(m.lon), y = Y(m.lat); if (x < -20 || x > w + 20 || y < -20 || y > h + 20) continue; simboloMarca(c, m, x, y, col); if (vista.z > 12000) letrero(m.n, x, y + 23, 12, "violeta"); }
+  // Sobre la carta oscurecida el rojo no se lee: de noche, los rótulos de encima van en ámbar.
+  const sobre = conCarta && document.documentElement.dataset.modo === "noche" ? k => k === "tinta" ? col("naranja") : col(k) : col;
+  pintarEscala(c, w, h, sobre);
+  c.font = "600 11px system-ui,sans-serif"; c.textAlign = "right"; c.lineWidth = 4; c.strokeStyle = col("fondo"); c.fillStyle = sobre("tinta");
+  const by = h - $("mapa").querySelector(".ab").offsetHeight - 18;
+  for (const m of ["strokeText", "fillText"]) c[m](conCarta ? "NO VÁLIDA para la navegación · © Instituto Hidrográfico de la Marina" : "No vale para navegar · © OpenStreetMap · Fondos EMODnet", w - 8, by);
+  const gu = guardada(); $("oficial").textContent = !oficial ? "Carta oficial: quitada" : guardando ? `Guardando ${guardando}` : gu ? `Carta oficial del ${fechaCorta(gu.f)}` : conCarta ? "Carta oficial · guardar" : "Carta oficial: sin internet";
+  $("ley").innerHTML = mias ? "<u>Añadir o borrar marcas</u>" : "Toca una señal · <u>Qué falta</u>"; $("veFaros").setAttribute("aria-pressed", !puertos && !mias); $("veMarcas").setAttribute("aria-pressed", mias); $("vePuertos").setAttribute("aria-pressed", puertos); $("mio").setAttribute("aria-pressed", vista.seguir);
+  // Lista: hacia dónde está cada faro. La flecha es respecto a la proa.
+  const proa = dato(barco, "brujula", t);
+  $("demoras").innerHTML = cerca.length ? cerca.map(({s, g, m, tapa}) => `<div><svg viewBox="-12 -12 24 24">${proa === null ? "" : `<path transform="rotate(${(g - proa).toFixed(0)})" d="M0-11L8 9L0 5L-8 9Z" fill="currentColor"/>`}</svg>
+    <span><b>${s.n}</b><small${tapa || s.granja ? ' class="ro"' : ""}>${s.dentro ? "¡Estás dentro de la zona!" : tapa ? puertos ? "Tierra en medio: hay que rodear" : "Tierra en medio: quizá no se vea" : s.l}${tapa || !s.a ? "" : ` · ${s.a} millas`}</small></span><span class="n" style="--s:34px">${gr(g)}</span><span class="n" style="--s:26px">${nf(m, 1)}<small> mi</small></span></div>`).join("") : `<div class="su">${mias && !MARCAS.length ? "Todavía no hay marcas tuyas" : "Sin posición del GPS"}</div>`;
 }
 
 // ---- PANTALLA, AVISOS Y CONEXIÓN -------------------------------------------
@@ -628,19 +1228,22 @@ const memoria = {
 // El recorrido y la rosa se guardan en el móvil. Los datos inventados, nunca.
 function guardar() {
   if (sim || !quiere) return;
-  memoria.poner(CLAVE, JSON.stringify({ruta: barco.ruta.map(p => p.map((v, i) => v === null || i === 2 ? v : +v.toFixed(i < 2 ? 6 : 1))), rosa: barco.rosa}));
+  memoria.poner(CLAVE, JSON.stringify({ruta: barco.ruta.map(p => p.map((v, i) => v === null || i === 2 ? v : +v.toFixed(i < 2 ? 6 : 1))), rosa: barco.rosa, horas: barco.horas}));
 }
 function recuperar() {
   try {
     const g = JSON.parse(memoria.leer(CLAVE)); if (!g) return;
     if (Array.isArray(g.ruta)) barco.ruta = g.ruta;
+    if (Array.isArray(g.horas)) barco.horas = g.horas.filter(u => u.m > Date.now() / 60000 - 60 && u.sog && u.vmg && u.tws);
     if (g.rosa && Date.now() - g.rosa.t < 3 * 3600e3) barco.rosa = g.rosa;   // otra salida: rosa nueva
   } catch {}
 }
 
 function pintar() {
   const t = ahora();
-  if (HOJAS[hoja][0] === "mapa") { if (!$("mapa")) montarMapa(); else pintarMapa(); }
+  const m = {mapa: 0, senales: 1}[HOJAS[hoja][0]];
+  if (m !== undefined) { if (!$("mapa") || vista !== VISTAS[m]) montarMapa(m === 1); else pintarMapa(); }
+  else if (HOJAS[hoja][0] === "polar") pintarPolar();
   else $("hoja").innerHTML = PINTA[HOJAS[hoja][0]](barco, t);
   $("nombre").innerHTML = `${HOJAS[hoja][1]}<small>Ver todas las hojas</small>`;
   const vivo = barco.tFrase && t - barco.tFrase < 5000;
@@ -702,7 +1305,7 @@ async function conectar() {
   empezarReal(); escuchar();
 }
 function empezarReal() {
-  if (sim || !quiere) { sim = null; barco = nuevoBarco(); recuperar(); vista.seguir = false; }
+  if (sim || !quiere) { sim = null; barco = nuevoBarco(); recuperar(); VISTAS.forEach(v => { v.seguir = false; }); }
   quiere = true; bytes = 0; ultimas = []; mantenerEncendida(); pintar();
 }
 async function escuchar() {
@@ -761,28 +1364,42 @@ $("copiar").onclick = async e => {
   try { await navigator.clipboard.writeText(x); e.target.textContent = "Copiado"; } catch { e.target.textContent = "No se pudo copiar"; }
   setTimeout(() => { e.target.textContent = "Copiar para enseñárselo a Claude"; }, 2500);
 };
-function ponerModo(m) { document.documentElement.dataset.modo = m; memoria.poner("barco-modo", m); $("modo").textContent = m === "noche" ? "Poner modo día" : "Poner modo noche"; pintar(); }
+// Día, noche o automático: de noche cuando el sol está puesto donde está el barco (o en Calpe).
+let modo = "auto";
+function solPuesto(ms, lat, lon) {
+  const d = ms / 864e5 - 10957.5, g = (357.529 + .98560028 * d) * RAD, l = (280.459 + .98564736 * d + 1.915 * Math.sin(g) + .02 * Math.sin(2 * g)) * RAD, e = 23.439 * RAD;
+  const dec = Math.asin(Math.sin(e) * Math.sin(l)), ar = Math.atan2(Math.cos(e) * Math.sin(l), Math.cos(l)), h = (280.46061837 + 360.98564736629 * d + lon) * RAD - ar;
+  return Math.asin(Math.sin(lat * RAD) * Math.sin(dec) + Math.cos(lat * RAD) * Math.cos(dec) * Math.cos(h)) / RAD < -.833;
+}
+function aplicarModo() {
+  const t = ahora(), n = modo === "auto" ? solPuesto(Date.now(), dato(barco, "lat", t) ?? 38.64, dato(barco, "lon", t) ?? .07) : modo === "noche";
+  document.documentElement.dataset.modo = n ? "noche" : "dia"; $("luz").textContent = n ? "Ver de día" : "Ver de noche";
+  $("modo").textContent = {auto: "Día y noche: solo", dia: "Siempre de día", noche: "Siempre de noche"}[modo];
+}
+function ponerModo(m) { modo = m; memoria.poner("barco-modo-2", m); aplicarModo(); pintar(); }
 function ponerSonido(s) { sonido = s; memoria.poner("barco-sonido", s ? "si" : "no"); $("son").textContent = s ? "Quitar pitido" : "Poner pitido"; }
-$("modo").onclick = () => ponerModo(document.documentElement.dataset.modo === "noche" ? "dia" : "noche");
+$("modo").onclick = () => ponerModo({auto: "dia", dia: "noche", noche: "auto"}[modo]);
+$("luz").onclick = () => ponerModo(document.documentElement.dataset.modo === "noche" ? "dia" : "noche");
 $("son").onclick = () => { despertarAudio(); ponerSonido(!sonido); };
 let x0 = null;
 $("hoja").addEventListener("pointerdown", e => { x0 = e.target.closest("#mapa") ? null : [e.clientX, e.clientY]; });
 addEventListener("pointerup", e => { if (x0) { const d = e.clientX - x0[0]; if (Math.abs(d) > 60 && Math.abs(d) > 2 * Math.abs(e.clientY - x0[1])) ir(hoja + (d < 0 ? 1 : -1)); } x0 = null; });
 addEventListener("pointerdown", despertarAudio);
-addEventListener("keydown", e => { if (e.key === "ArrowRight") ir(hoja + 1); if (e.key === "ArrowLeft") ir(hoja - 1); });
+addEventListener("keydown", e => { if (e.target.closest?.("input,select,textarea")) return; if (e.key === "ArrowRight") ir(hoja + 1); if (e.key === "ArrowLeft") ir(hoja - 1); });
 addEventListener("resize", pintar);
 document.addEventListener("visibilitychange", () => { if (document.hidden) guardar(); else if (quiere) mantenerEncendida(); });
 
 // ---- Arranque ----
-ponerSonido(memoria.leer("barco-sonido") !== "no");
+montarMarcas(); oficial = memoria.leer("ihm-ver") !== "no";
+ponerSonido(memoria.leer("barco-sonido") !== "no"); vela = memoria.leer("barco-vela") === "spi" ? "spi" : "genova";
 hoja = (+memoria.leer("barco-hoja") || 0) % HOJAS.length;
 if (location.hash) hoja = Math.max(0, HOJAS.findIndex(h => "#" + h[0] === location.hash));
-ponerModo(memoria.leer("barco-modo") || "dia");
+ponerModo(memoria.leer("barco-modo-2") || "auto");
 let tGuardado = 0;
 setInterval(() => {
   if (sim) correr(Math.max(1, Math.min(5, Math.round((Date.now() - sim.t) / 1000)))); else if (quiere) cadaSegundo(barco, Date.now());
   if (Date.now() - tGuardado > 30000) { tGuardado = Date.now(); guardar(); }
-  pintar();
+  aplicarModo(); pintar();
 }, 1000);
 if (VISTA) empezarDemo();
 else {
